@@ -1,23 +1,27 @@
 {
  "format": 1,
- "tag": "v0.1.0-beta.11",
- "version": "0.1.0-beta.11",
- "serial": 1797452620,
- "commit": "62d47ebdf834ef20ad8c471b11ed476850dad768",
- "appHash": "bbfde59ae9c6424fd9c39ef8737ee3483adbfc3e1c5975ac446082f63496a874",
+ "tag": "v0.1.0-beta.12",
+ "version": "0.1.0-beta.12",
+ "serial": 1797456083,
+ "commit": "2cdb5a2f123552f4c892c8e485bb68aa2e80461b",
+ "appHash": "fc41ef29a345f70dd16ced04f344fdd7709bcf26c2ee5dae1f76d27d851b054d",
  "cloud": "https://viwfegnimysitemqkvcj.supabase.co",
- "builtAt": "2026-12-16T20:55:51.443Z",
- "notes": [],
+ "builtAt": "2026-12-16T21:31:45.199Z",
+ "notes": [
+  "Update notices stay above page transitions, with distinct actions for release notes and postponing the update.",
+  "Updates shows your installed version and the available update separately.",
+  "Release notes have their own section, and checking for updates is separate from installing them."
+ ],
  "assets": {
   "arm64": {
-   "url": "https://github.com/eth4n-dev/omnia-releases/releases/download/v0.1.0-beta.11/Omnia-darwin-arm64.zip",
-   "sha256": "a3a6ceed428da1565498615af83bf11c547437e64d18003e31c2eba9fd80d89d",
-   "size": 141754006
+   "url": "https://github.com/eth4n-dev/omnia-releases/releases/download/v0.1.0-beta.12/Omnia-darwin-arm64.zip",
+   "sha256": "0d95296ff2c9f1f4c2fcec2c747fed26ebb713f078d9eee50111b1e0b3f619b7",
+   "size": 141755002
   },
   "x64": {
-   "url": "https://github.com/eth4n-dev/omnia-releases/releases/download/v0.1.0-beta.11/Omnia-darwin-x64.zip",
-   "sha256": "1eccaf09276dbab5f98ec67b6914843544f72a02a0d2edf667281734a6d4d8aa",
-   "size": 147874357
+   "url": "https://github.com/eth4n-dev/omnia-releases/releases/download/v0.1.0-beta.12/Omnia-darwin-x64.zip",
+   "sha256": "f50ec3e38bf64d56dba9c705a623b6233daedfb3df8be1220b89f72cee88c2dd",
+   "size": 147874475
   }
  }
 }
