@@ -1,0 +1,27 @@
+{
+ "format": 1,
+ "tag": "v0.1.0-beta.8",
+ "version": "0.1.0-beta.8",
+ "serial": 1797427506,
+ "commit": "f6732ee954fb29c021033f1fb1476a36ab589e68",
+ "appHash": "cf1c84bb217af91da0bebb57663bf404f750c85e21a5ba13f37d7e7787cb26f2",
+ "cloud": "https://viwfegnimysitemqkvcj.supabase.co",
+ "builtAt": "2026-12-16T13:35:01.706Z",
+ "notes": [
+  "Built-in Mac auto-updates: downloaded Mac copies now check for updates and install them in one click from Settings -> Updates.",
+  "Smarter update checks: installer-only or packaging changes no longer prompt already-installed Windows and Mac users to update.",
+  "Calmer, sync-aware folder recovery: Omnia Sync accounts automatically recreate a missing local folder and refill it from your account; cloud-drive and local folders show a clear, non-scary prompt."
+ ],
+ "assets": {
+  "arm64": {
+   "url": "https://github.com/eth4n-dev/omnia-releases/releases/download/v0.1.0-beta.8/Omnia-darwin-arm64.zip",
+   "sha256": "5bc4c50d2b9fdc275980a4f4a2d9305b8af4a90f733c55a3848771485c2f04ca",
+   "size": 141751124
+  },
+  "x64": {
+   "url": "https://github.com/eth4n-dev/omnia-releases/releases/download/v0.1.0-beta.8/Omnia-darwin-x64.zip",
+   "sha256": "61263870d767f417fd632abb651dd7c13205d4b8915d320d9ac57ad7e1215389",
+   "size": 147871448
+  }
+ }
+}
