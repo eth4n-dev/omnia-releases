@@ -1,27 +1,23 @@
 {
  "format": 1,
- "tag": "v0.1.0-beta.9",
- "version": "0.1.0-beta.9",
- "serial": 1797430022,
- "commit": "bee493b6c9752dccc6fa8620cac04d9781889d21",
- "appHash": "597a3c160e5b1834f38ccee72c0646d6191316f4547d0cc70447a1a15ac7e0f3",
+ "tag": "v0.1.0-beta.10",
+ "version": "0.1.0-beta.10",
+ "serial": 1797432775,
+ "commit": "a110a5f9cfc491fd3523ce4305e0320cab97549c",
+ "appHash": "0cee3683201b754c3a80410d7b0429142c4dbc7268e8b8da0def8b6cfca7a4e8",
  "cloud": "https://viwfegnimysitemqkvcj.supabase.co",
- "builtAt": "2026-12-16T14:18:16.552Z",
- "notes": [
-  "Reworked Dashboard with an open editorial grid, 7-day study rhythm bars, and a vertical Today's schedule timeline.",
-  "Moved desktop menu-bar and launch-at-login toggles out of Notifications into Settings -> Startup & menu bar.",
-  "Light high-contrast Mac DMG installer background so Finder icon labels stay clearly readable."
- ],
+ "builtAt": "2026-12-16T17:49:40.311Z",
+ "notes": [],
  "assets": {
   "arm64": {
-   "url": "https://github.com/eth4n-dev/omnia-releases/releases/download/v0.1.0-beta.9/Omnia-darwin-arm64.zip",
-   "sha256": "6cfcc60dde5c22e2451d8efe260f141851c8e360a1302b1dac4a1e16d0be4e41",
-   "size": 141754299
+   "url": "https://github.com/eth4n-dev/omnia-releases/releases/download/v0.1.0-beta.10/Omnia-darwin-arm64.zip",
+   "sha256": "f2b9a6f07093329d4c92d9aae8c92858131ebacf63c6e36ccb808ac4c96319b5",
+   "size": 141754847
   },
   "x64": {
-   "url": "https://github.com/eth4n-dev/omnia-releases/releases/download/v0.1.0-beta.9/Omnia-darwin-x64.zip",
-   "sha256": "78ee4ebed540d10150b6365e444c08dfc4f8b1e601d057a0be51b483588f5346",
-   "size": 147873023
+   "url": "https://github.com/eth4n-dev/omnia-releases/releases/download/v0.1.0-beta.10/Omnia-darwin-x64.zip",
+   "sha256": "f304bf2de2e6f01172ef8de87a5630f85a0562503783c946c81b34f471d92b2c",
+   "size": 147875019
   }
  }
 }
