@@ -1,27 +1,27 @@
 {
  "format": 1,
- "tag": "v0.1.0-beta.8",
- "version": "0.1.0-beta.8",
- "serial": 1797427506,
- "commit": "f6732ee954fb29c021033f1fb1476a36ab589e68",
- "appHash": "cf1c84bb217af91da0bebb57663bf404f750c85e21a5ba13f37d7e7787cb26f2",
+ "tag": "v0.1.0-beta.9",
+ "version": "0.1.0-beta.9",
+ "serial": 1797430022,
+ "commit": "bee493b6c9752dccc6fa8620cac04d9781889d21",
+ "appHash": "597a3c160e5b1834f38ccee72c0646d6191316f4547d0cc70447a1a15ac7e0f3",
  "cloud": "https://viwfegnimysitemqkvcj.supabase.co",
- "builtAt": "2026-12-16T13:35:01.706Z",
+ "builtAt": "2026-12-16T14:18:16.552Z",
  "notes": [
-  "Built-in Mac auto-updates: downloaded Mac copies now check for updates and install them in one click from Settings -> Updates.",
-  "Smarter update checks: installer-only or packaging changes no longer prompt already-installed Windows and Mac users to update.",
-  "Calmer, sync-aware folder recovery: Omnia Sync accounts automatically recreate a missing local folder and refill it from your account; cloud-drive and local folders show a clear, non-scary prompt."
+  "Reworked Dashboard with an open editorial grid, 7-day study rhythm bars, and a vertical Today's schedule timeline.",
+  "Moved desktop menu-bar and launch-at-login toggles out of Notifications into Settings -> Startup & menu bar.",
+  "Light high-contrast Mac DMG installer background so Finder icon labels stay clearly readable."
  ],
  "assets": {
   "arm64": {
-   "url": "https://github.com/eth4n-dev/omnia-releases/releases/download/v0.1.0-beta.8/Omnia-darwin-arm64.zip",
-   "sha256": "5bc4c50d2b9fdc275980a4f4a2d9305b8af4a90f733c55a3848771485c2f04ca",
-   "size": 141751124
+   "url": "https://github.com/eth4n-dev/omnia-releases/releases/download/v0.1.0-beta.9/Omnia-darwin-arm64.zip",
+   "sha256": "6cfcc60dde5c22e2451d8efe260f141851c8e360a1302b1dac4a1e16d0be4e41",
+   "size": 141754299
   },
   "x64": {
-   "url": "https://github.com/eth4n-dev/omnia-releases/releases/download/v0.1.0-beta.8/Omnia-darwin-x64.zip",
-   "sha256": "61263870d767f417fd632abb651dd7c13205d4b8915d320d9ac57ad7e1215389",
-   "size": 147871448
+   "url": "https://github.com/eth4n-dev/omnia-releases/releases/download/v0.1.0-beta.9/Omnia-darwin-x64.zip",
+   "sha256": "78ee4ebed540d10150b6365e444c08dfc4f8b1e601d057a0be51b483588f5346",
+   "size": 147873023
   }
  }
 }
