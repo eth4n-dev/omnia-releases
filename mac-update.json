@@ -1,23 +1,23 @@
 {
  "format": 1,
- "tag": "v0.1.0-beta.13",
- "version": "0.1.0-beta.13",
- "serial": 1797498990,
- "commit": "7cac459e5e1861153e90575b6009b9216946e6c9",
- "appHash": "97ec97a89364318fcf97a239b9ff1422c05c7fb37b77c82d13c51b0b600d53fc",
+ "tag": "v0.1.0-beta.14",
+ "version": "0.1.0-beta.14",
+ "serial": 1797504424,
+ "commit": "63106d623a3b564ed98e530ab7e688c6fbc0ba2a",
+ "appHash": "5497e2b13462ff4c26c668f535a13767ebb706c6dd331f2f89e56793226546a8",
  "cloud": "https://viwfegnimysitemqkvcj.supabase.co",
- "builtAt": "2026-12-17T09:25:12.411Z",
+ "builtAt": "2026-12-17T10:58:02.499Z",
  "notes": [],
  "assets": {
   "arm64": {
-   "url": "https://github.com/eth4n-dev/omnia-releases/releases/download/v0.1.0-beta.13/Omnia-darwin-arm64.zip",
-   "sha256": "d09bf1156cfa8bf82ed988785f0dc24deb7c842d47016e698acd02768e97db43",
-   "size": 141756261
+   "url": "https://github.com/eth4n-dev/omnia-releases/releases/download/v0.1.0-beta.14/Omnia-darwin-arm64.zip",
+   "sha256": "1e1f88800c665cbc9e8f9d4c2de1fb4f3f1ea0b28382a487318afd159aea5eca",
+   "size": 141765544
   },
   "x64": {
-   "url": "https://github.com/eth4n-dev/omnia-releases/releases/download/v0.1.0-beta.13/Omnia-darwin-x64.zip",
-   "sha256": "876b2587b39dcd26a8bd7371aceaba97d95979116f8a1d9c9de80ad74fcacb6c",
-   "size": 147875676
+   "url": "https://github.com/eth4n-dev/omnia-releases/releases/download/v0.1.0-beta.14/Omnia-darwin-x64.zip",
+   "sha256": "5c8e07fd022688927740732e11e4e53026665b9b3de49e737ccbe8726f706533",
+   "size": 147885526
   }
  }
 }
