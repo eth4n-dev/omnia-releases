@@ -1,23 +1,23 @@
 {
  "format": 1,
- "tag": "v0.1.0-beta.16",
- "version": "0.1.0-beta.16",
- "serial": 1797517659,
- "commit": "17b736abe19c16c54d4c78b35a79d67cd34eba69",
- "appHash": "afdadf5b95ca4a7736271a761396751edef372bb483008bc9d8a3cc3dd837aa5",
+ "tag": "v0.1.0-beta.17",
+ "version": "0.1.0-beta.17",
+ "serial": 1797883948,
+ "commit": "fe585de9271a0b5afa9b6617663da8dc6df0f837",
+ "appHash": "495df73c5c9f7589b72358da488e2b0bc9fcc946d503c62cb53503118e5336cf",
  "cloud": "https://viwfegnimysitemqkvcj.supabase.co",
- "builtAt": "2026-12-17T14:43:26.350Z",
- "notes": [],
+ "builtAt": "2026-12-21T20:20:51.046Z",
+ "notes": [
+  "New Sudoku page: Classic, Killer, Diagonal, 6x6, 16x16, Samurai and Multi, five levels and a daily puzzle",
+  "Hints that show which numbers force the answer, with stronger highlights",
+  "Ask, keep or start over when switching mode during a game",
+  "Opening notifications no longer saves or syncs the workspace"
+ ],
  "assets": {
   "arm64": {
-   "url": "https://github.com/eth4n-dev/omnia-releases/releases/download/v0.1.0-beta.16/Omnia-darwin-arm64.zip",
-   "sha256": "53314ac3538f76d730ebf9f012299acf1eaffe066ed623a69c227b30e17b1d7d",
-   "size": 141765767
-  },
-  "x64": {
-   "url": "https://github.com/eth4n-dev/omnia-releases/releases/download/v0.1.0-beta.16/Omnia-darwin-x64.zip",
-   "sha256": "2c76bf6832554efa28e335d182725ba4f5b4cddaa1efce2335c168a99054d3b7",
-   "size": 147885749
+   "url": "https://github.com/eth4n-dev/omnia-releases/releases/download/v0.1.0-beta.17/Omnia-darwin-arm64.zip",
+   "sha256": "cdef23cf5b295eb5801782af196caa8b6210c816611308fa8cbc18e56dad9beb",
+   "size": 141840346
   }
  }
 }
