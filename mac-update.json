@@ -1,23 +1,23 @@
 {
  "format": 1,
- "tag": "v0.1.0-beta.17",
- "version": "0.1.0-beta.17",
- "serial": 1797883948,
- "commit": "fe585de9271a0b5afa9b6617663da8dc6df0f837",
- "appHash": "495df73c5c9f7589b72358da488e2b0bc9fcc946d503c62cb53503118e5336cf",
+ "tag": "v0.1.0-beta.18",
+ "version": "0.1.0-beta.18",
+ "serial": 1797887462,
+ "commit": "bc4c0d1c67acbd50b65115ddc40c41154a92d8cd",
+ "appHash": "9e797c6f6dbb3acad3d3cb3ef51e6c0ddde8e655f83b8ff13849b8e3d4e12ff7",
  "cloud": "https://viwfegnimysitemqkvcj.supabase.co",
- "builtAt": "2026-12-21T20:20:51.046Z",
+ "builtAt": "2026-12-21T21:18:50.586Z",
  "notes": [
-  "New Sudoku page: Classic, Killer, Diagonal, 6x6, 16x16, Samurai and Multi, five levels and a daily puzzle",
-  "Hints that show which numbers force the answer, with stronger highlights",
-  "Ask, keep or start over when switching mode during a game",
-  "Opening notifications no longer saves or syncs the workspace"
+  "Sudoku: choose a level on the board instead of a game starting by itself",
+  "Sudoku: calmer blue-grey highlights and softer hints; row, column and box highlighted by default",
+  "Sudoku: your numbers in soft blue, as bold as the puzzle's",
+  "Course files: add any kind of file; code and notebooks open in the viewer"
  ],
  "assets": {
   "arm64": {
-   "url": "https://github.com/eth4n-dev/omnia-releases/releases/download/v0.1.0-beta.17/Omnia-darwin-arm64.zip",
-   "sha256": "cdef23cf5b295eb5801782af196caa8b6210c816611308fa8cbc18e56dad9beb",
-   "size": 141840346
+   "url": "https://github.com/eth4n-dev/omnia-releases/releases/download/v0.1.0-beta.18/Omnia-darwin-arm64.zip",
+   "sha256": "fbfdd51c0aa0a7b2f8f550777da6ae78c66208becb26843466bbf2f30d8958c1",
+   "size": 141848486
   }
  }
 }
