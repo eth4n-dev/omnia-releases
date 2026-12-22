@@ -1,23 +1,18 @@
 {
  "format": 1,
- "tag": "v0.1.0-beta.18",
- "version": "0.1.0-beta.18",
- "serial": 1797887462,
- "commit": "bc4c0d1c67acbd50b65115ddc40c41154a92d8cd",
- "appHash": "9e797c6f6dbb3acad3d3cb3ef51e6c0ddde8e655f83b8ff13849b8e3d4e12ff7",
+ "tag": "v0.1.0-beta.19",
+ "version": "0.1.0-beta.19",
+ "serial": 1797938242,
+ "commit": "34d32b2c6f56c5774d348f299084fb42e59f4bc8",
+ "appHash": "8cee9e723a15d7029397482e192dbdb4dbb31fef56e14daea5d20697d0230bc4",
  "cloud": "https://viwfegnimysitemqkvcj.supabase.co",
- "builtAt": "2026-12-21T21:18:50.586Z",
- "notes": [
-  "Sudoku: choose a level on the board instead of a game starting by itself",
-  "Sudoku: calmer blue-grey highlights and softer hints; row, column and box highlighted by default",
-  "Sudoku: your numbers in soft blue, as bold as the puzzle's",
-  "Course files: add any kind of file; code and notebooks open in the viewer"
- ],
+ "builtAt": "2026-12-22T11:38:13.304Z",
+ "notes": [],
  "assets": {
   "arm64": {
-   "url": "https://github.com/eth4n-dev/omnia-releases/releases/download/v0.1.0-beta.18/Omnia-darwin-arm64.zip",
-   "sha256": "fbfdd51c0aa0a7b2f8f550777da6ae78c66208becb26843466bbf2f30d8958c1",
-   "size": 141848486
+   "url": "https://github.com/eth4n-dev/omnia-releases/releases/download/v0.1.0-beta.19/Omnia-darwin-arm64.zip",
+   "sha256": "4bfa6cd55c2eaac5a535be6431117ebd0fa80c9002939dbd8377664da4e4fe9e",
+   "size": 141884764
   }
  }
 }
