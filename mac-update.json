@@ -1,18 +1,25 @@
 {
  "format": 1,
- "tag": "v0.1.0-beta.20",
- "version": "0.1.0-beta.20",
- "serial": 1797953686,
- "commit": "f0e0c451752f340fa61469d00381fa8315e3f313",
- "appHash": "4a23103b9a44339d433e4799e54d37afe47f804c0e769e62e4819293f2e10602",
+ "tag": "v1.0.0",
+ "version": "1.0.0",
+ "serial": 1798127024,
+ "commit": "7e80b291a72da41e62ff4dc80f2c15b2579268d9",
+ "appHash": "f3ecd7075858865b34bf4b3ad525cfe9e9f587c68456c3363858b17877141209",
  "cloud": "https://viwfegnimysitemqkvcj.supabase.co",
- "builtAt": "2026-12-22T15:44:25.347Z",
- "notes": [],
+ "builtAt": "2026-12-24T15:57:24.825Z",
+ "notes": [
+  "LaTeX: write .tex files with the PDF beside them, made on your own device.",
+  "Flashcards: a new page for decks of cards, with Study, Write and Match.",
+  "Post-its: a new page, a wall of short notes to move around and zoom in.",
+  "Dashboard: arrange blocks freely, with clocks, pictures, memos and shortcuts to any page.",
+  "Calendar and Exam prep: plan study blocks, and see each day up to an exam.",
+  "Sidebar: choose your pages, put it on the right, and let pages turn into icons when space is short."
+ ],
  "assets": {
   "arm64": {
-   "url": "https://github.com/eth4n-dev/omnia-releases/releases/download/v0.1.0-beta.20/Omnia-darwin-arm64.zip",
-   "sha256": "310cf0fd2a788e304270ff8aa21ce5ea396304a6fc4fc24fd033ce93b63c7872",
-   "size": 142018035
+   "url": "https://github.com/eth4n-dev/omnia-releases/releases/download/v1.0.0/Omnia-darwin-arm64.zip",
+   "sha256": "4162000d1581d38ac4ac84b63c189c05b1b5fb6c3bc998fe9042fe7cb61177f7",
+   "size": 142855318
   }
  }
 }
