@@ -1,22 +1,23 @@
 {
  "format": 1,
- "tag": "v1.1.0",
- "version": "1.1.0",
- "serial": 1798156914,
- "commit": "8b5619756de6e881827550993de194ddd9aa8ab4",
- "appHash": "8b96d450900424fd5190d7a92b7b831be81d0eb76a43b25dfedfc1ebbe3b258f",
+ "tag": "v1.2.0",
+ "version": "1.2.0",
+ "serial": 1798233398,
+ "commit": "7f3a57db31692bc3a7b6afc14f5bdd5be0308424",
+ "appHash": "327caf2d6fcfc67f0860664330bd5ce6eb545881fbf8544d8a6623fab60dddd2",
  "cloud": "https://viwfegnimysitemqkvcj.supabase.co",
- "builtAt": "2026-12-25T00:15:02.558Z",
+ "builtAt": "2026-12-25T21:24:37.277Z",
  "notes": [
-  "Dashboard: drag a block and the others move aside.",
-  "List of pages: put it in the order you like by dragging.",
-  "Calmer to use: windows fade away and lists slide into place.",
-  "Handwriting: pen strokes no longer break off.",
-  "Post-its: take back a mistake, make words bold, write lists.",
-  "Sudoku: start several games and finish them later.",
-  "New to Omnia: a shorter introduction, and you choose which pages you want.",
-  "Italian, French and German: many more texts in your language.",
-  "Please update Omnia on every device you use, so no unfinished Sudoku game gets lost."
+  "Handwriting: write on a page that never ends, and press a chosen tool again to put it away.",
+  "Reminders: Omnia tells you about exams, events and to-dos before they start.",
+  "Search: finds everything you wrote, also to-dos, events, flashcards and post-its.",
+  "Flashcards: add pictures, bring in cards from Quizlet or Anki, send a deck to a friend.",
+  "Reading a PDF: turn selected words or your highlights into flashcards.",
+  "To-dos: write the day and time right into a new one.",
+  "Folders: give your own folders a color.",
+  "Phones and tablets: Omnia fits the screen better.",
+  "Italian, French and German: hundreds more texts in your language.",
+  "Please update Omnia on every device you use, so no picture on a flashcard gets lost."
  ],
  "news": [
   {
@@ -252,19 +253,19 @@
       ],
       [
        "For the puzzle of the day, you now choose the kind of game. How hard it is stays a surprise.",
-       "Per il puzzle del giorno ora scegli tu il tipo di gioco. La difficoltà resta una sorpresa.",
+       "Per il Sudoku del giorno ora scegli tu il tipo di gioco. La difficoltà resta una sorpresa.",
        "Pour la grille du jour, tu choisis maintenant le type de jeu. La difficulté reste une surprise.",
        "Beim Tagesrätsel wählst du jetzt die Art des Spiels. Wie schwer es ist, bleibt eine Überraschung."
       ],
       [
        "Large puzzles are easier to look at up close: make them bigger, then drag to move around.",
-       "I puzzle grandi si guardano meglio da vicino: ingrandiscili, poi trascina per spostarti.",
+       "I Sudoku grandi si guardano meglio da vicino: ingrandiscili, poi trascina per spostarti.",
        "Les grandes grilles se regardent mieux de près : agrandis-les, puis fais glisser pour te déplacer.",
        "Große Rätsel lassen sich besser aus der Nähe ansehen: Vergrößere sie und zieh, um dich zu bewegen."
       ],
       [
        "While you play, you can see how much of the puzzle you have filled in.",
-       "Mentre giochi vedi quanta parte del puzzle hai completato.",
+       "Mentre giochi vedi quanta parte dello schema hai completato.",
        "Pendant la partie, tu vois quelle part de la grille tu as remplie.",
        "Beim Spielen siehst du, wie viel vom Rätsel du schon ausgefüllt hast."
       ]
@@ -299,13 +300,263 @@
      ]
     }
    ]
+  },
+  {
+   "id": 4,
+   "pages": [
+    {
+     "name": [
+      "Dashboard",
+      "Panoramica",
+      "Tableau de bord",
+      "Übersicht"
+     ],
+     "added": false,
+     "points": [
+      [
+       "Search at the top now finds everything you wrote: to-dos, events, flashcards and post-its too. You can also use it to open a page or add a to-do.",
+       "La ricerca in alto ora trova tutto ciò che hai scritto: anche attività, eventi, flashcard e post-it. Puoi usarla anche per aprire una pagina o aggiungere un’attività.",
+       "La recherche en haut trouve maintenant tout ce que tu as écrit : aussi les tâches, les événements, les cartes mémoire et les post-its. Elle sert aussi à ouvrir une page ou à ajouter une tâche.",
+       "Die Suche oben findet jetzt alles, was du geschrieben hast: auch To-dos, Termine, Lernkarten und Haftnotizen. Du kannst damit auch eine Seite öffnen oder ein To-do hinzufügen."
+      ],
+      [
+       "Press a to-do on your Dashboard to open and change it. Unfinished ones from earlier days move to today with one button.",
+       "Premi un’attività nella Panoramica per aprirla e modificarla. Quelle non finite dei giorni precedenti passano a oggi con un solo pulsante.",
+       "Appuie sur une tâche du tableau de bord pour l’ouvrir et la modifier. Celles des jours précédents passent à aujourd’hui avec un seul bouton.",
+       "Drücke auf ein To-do in der Übersicht, um es zu öffnen und zu ändern. Nicht erledigte von früheren Tagen kommen mit einem Knopfdruck auf heute."
+      ],
+      [
+       "While the study timer runs, choose the subject right below it.",
+       "Mentre il timer di studio è attivo, scegli la materia subito sotto.",
+       "Pendant que le minuteur d’étude tourne, choisis la matière juste en dessous.",
+       "Während die Lernzeit läuft, wähle das Fach direkt darunter."
+      ],
+      [
+       "Each subject page now shows its next exam and flashcards.",
+       "La pagina di ogni materia ora mostra il prossimo esame e le sue flashcard.",
+       "La page de chaque matière montre maintenant son prochain examen et ses cartes mémoire.",
+       "Jede Fachseite zeigt jetzt die nächste Prüfung und die Lernkarten."
+      ],
+      [
+       "On Sundays and Mondays the Dashboard shows a short look back: what you did, what is still open and what comes next. Close it if you don’t need it.",
+       "La domenica e il lunedì la Panoramica mostra un breve riepilogo: cosa hai fatto, cosa resta da fare e cosa ti aspetta. Chiudilo se non ti serve.",
+       "Le dimanche et le lundi, le tableau de bord montre un court bilan : ce que tu as fait, ce qui reste à faire et ce qui vient ensuite. Ferme-le si tu n’en as pas besoin.",
+       "Sonntags und montags zeigt die Übersicht einen kurzen Rückblick: was du gemacht hast, was noch offen ist und was als Nächstes kommt. Schließ ihn, wenn du ihn nicht brauchst."
+      ],
+      [
+       "If something goes wrong, Omnia now tells you in plain words what happened, whether your work is safe and what you can do.",
+       "Se qualcosa va storto, ora Omnia ti dice con parole semplici cosa è successo, se il tuo lavoro è al sicuro e cosa puoi fare.",
+       "Si quelque chose ne va pas, Omnia te dit maintenant avec des mots simples ce qui s’est passé, si ton travail est en sécurité et ce que tu peux faire.",
+       "Wenn etwas schiefgeht, sagt dir Omnia jetzt in einfachen Worten, was passiert ist, ob deine Arbeit sicher ist und was du tun kannst."
+      ],
+      [
+       "Messages like these now appear in front at the top and leave by themselves, so the page no longer jumps.",
+       "Questi messaggi ora compaiono in primo piano in alto e spariscono da soli, così la pagina non si sposta più.",
+       "Ces messages s’affichent maintenant au premier plan en haut et disparaissent tout seuls : la page ne bouge plus.",
+       "Solche Meldungen erscheinen jetzt oben im Vordergrund und verschwinden von selbst, sodass die Seite nicht mehr springt."
+      ],
+      [
+       "Reminders and news from friends now come out of the bell at the top. Missed one? Press the bell to see it again.",
+       "I promemoria e le novità dagli amici ora escono dalla campanella in alto. Te ne è sfuggito uno? Premi la campanella per rivederlo.",
+       "Les rappels et les nouvelles de tes amis sortent maintenant de la cloche en haut. Tu en as manqué un ? Appuie sur la cloche pour le revoir.",
+       "Erinnerungen und Neues von Freunden kommen jetzt aus der Glocke oben. Etwas verpasst? Drücke auf die Glocke, um es noch einmal zu sehen."
+      ],
+      [
+       "On a phone or tablet, Omnia fits the screen better: Save stays in view above the keyboard, small buttons are easier to press, and you can hold your phone sideways.",
+       "Su telefono e tablet Omnia si adatta meglio allo schermo: Salva resta visibile sopra la tastiera, i pulsanti piccoli sono più facili da premere e puoi tenere il telefono in orizzontale.",
+       "Sur téléphone et tablette, Omnia s’adapte mieux à l’écran : Enregistrer reste visible au-dessus du clavier, les petits boutons sont plus faciles à toucher et tu peux tenir ton téléphone à l’horizontale.",
+       "Auf Handy und Tablet passt Omnia besser auf den Bildschirm: Speichern bleibt über der Tastatur sichtbar, kleine Knöpfe sind leichter zu treffen, und du kannst dein Handy quer halten."
+      ],
+      [
+       "In Italian, French and German, hundreds more texts are now in your language, and many sentences are clearer.",
+       "In italiano, francese e tedesco altre centinaia di testi sono ora nella tua lingua e molte frasi sono più chiare.",
+       "En italien, français et allemand, des centaines d’autres textes sont maintenant dans ta langue, et beaucoup de phrases sont plus claires.",
+       "Auf Italienisch, Französisch und Deutsch sind jetzt Hunderte weitere Texte in deiner Sprache, und viele Sätze sind klarer."
+      ]
+     ]
+    },
+    {
+     "name": [
+      "Course files",
+      "File del corso",
+      "Fichiers du cours",
+      "Kursdateien"
+     ],
+     "added": false,
+     "points": [
+      [
+       "Reading a PDF? Select some words and press Flashcard to make a card from them.",
+       "Stai leggendo un PDF? Seleziona alcune parole e premi Flashcard per farne una carta.",
+       "Tu lis un PDF ? Sélectionne des mots et appuie sur Carte mémoire pour en faire une carte.",
+       "Liest du ein PDF? Markiere ein paar Wörter und drücke Lernkarte, um daraus eine Karte zu machen."
+      ],
+      [
+       "If you have highlighted a PDF, you can turn all the highlights into flashcards at once: open the menu with the three dots and press Flashcards from highlights.",
+       "Se hai evidenziato un PDF, puoi trasformare tutte le evidenziazioni in flashcard in una volta: apri il menu con i tre puntini e premi Flashcard dalle evidenziazioni.",
+       "Si tu as surligné un PDF, tu peux transformer tous les surlignages en cartes mémoire d’un coup : ouvre le menu à trois points et appuie sur Cartes mémoire à partir des surlignages.",
+       "Hast du ein PDF markiert, kannst du aus allen Markierungen auf einmal Lernkarten machen: Öffne das Menü mit den drei Punkten und drücke Lernkarten aus Markierungen."
+      ],
+      [
+       "When you add several files at once, Omnia asks only once where to keep them.",
+       "Quando aggiungi più file insieme, Omnia chiede una volta sola dove metterli.",
+       "Quand tu ajoutes plusieurs fichiers à la fois, Omnia demande une seule fois où les ranger.",
+       "Wenn du mehrere Dateien auf einmal hinzufügst, fragt Omnia nur einmal, wohin sie sollen."
+      ],
+      [
+       "Running out of space? Open Settings, then Data & account: there you see which files take up the most. Large photos you add now take up less space by themselves.",
+       "Lo spazio sta finendo? Apri Impostazioni, poi Dati e account: lì vedi quali file ne occupano di più. Le foto grandi che aggiungi ora occupano meno spazio da sole.",
+       "Tu manques de place ? Ouvre Réglages, puis Données et compte : tu y vois quels fichiers en prennent le plus. Les grandes photos que tu ajoutes prennent maintenant moins de place toutes seules.",
+       "Wird der Platz knapp? Öffne Einstellungen, dann Daten und Konto: Dort siehst du, welche Dateien am meisten belegen. Große Fotos, die du hinzufügst, brauchen jetzt von selbst weniger Platz."
+      ],
+      [
+       "Long PDFs no longer get stuck when you turn pages or make them bigger, above all in the Omnia app on your computer.",
+       "I PDF lunghi non si bloccano più quando giri pagina o li ingrandisci, soprattutto nell’app Omnia sul computer.",
+       "Les longs PDF ne se bloquent plus quand tu tournes les pages ou que tu les agrandis, surtout dans l’app Omnia sur ton ordinateur.",
+       "Lange PDFs bleiben nicht mehr hängen, wenn du blätterst oder sie vergrößerst, vor allem in der Omnia-App auf deinem Computer."
+      ],
+      [
+       "Folders stay closed when you choose where to put a file or look for one while reading. Press the small arrow in front of a folder to see what is inside.",
+       "Le cartelle restano chiuse quando scegli dove mettere un file o ne cerchi uno mentre leggi. Premi la piccola freccia davanti a una cartella per vedere cosa contiene.",
+       "Les dossiers restent fermés quand tu choisis où ranger un fichier ou que tu en cherches un pendant ta lecture. Appuie sur la petite flèche devant un dossier pour voir ce qu’il contient.",
+       "Ordner bleiben geschlossen, wenn du einen Platz für eine Datei wählst oder beim Lesen eine suchst. Drücke auf den kleinen Pfeil vor einem Ordner, um zu sehen, was darin ist."
+      ],
+      [
+       "Give a folder of your own a color: click it with the right mouse button, or hold your finger on it, and press Folder color.",
+       "Dai un colore alle tue cartelle: fai clic con il tasto destro del mouse, o tieni il dito sulla cartella, e premi Colore della cartella.",
+       "Donne une couleur à tes dossiers : clique dessus avec le bouton droit de la souris, ou garde le doigt appuyé, puis appuie sur Couleur du dossier.",
+       "Gib deinen eigenen Ordnern eine Farbe: Klicke mit der rechten Maustaste darauf oder halte den Finger darauf und drücke Ordnerfarbe."
+      ],
+      [
+       "When you add a note or PDF a friend sent you, you can now put it in any of your own folders.",
+       "Quando aggiungi una nota o un PDF che ti ha mandato un amico, ora puoi mettere il file in qualsiasi tua cartella.",
+       "Quand tu ajoutes une note ou un PDF qu’un ami t’a envoyé, tu peux maintenant le ranger dans n’importe lequel de tes dossiers.",
+       "Wenn du eine Notiz oder ein PDF von jemandem aus deiner Freundesliste hinzufügst, kannst du die Datei jetzt in jeden deiner eigenen Ordner legen."
+      ],
+      [
+       "You can now write by hand on a page that never ends: open Course files, press New note and choose Infinite canvas. Move around and zoom with two fingers.",
+       "Ora puoi scrivere a mano su una pagina senza fine: apri File del corso, premi Nuova nota e scegli Tela infinita. Con due dita ti sposti e ingrandisci.",
+       "Tu peux maintenant écrire à la main sur une page sans fin : ouvre Fichiers du cours, appuie sur Nouvelle note et choisis Toile infinie. Déplace-toi et zoome avec deux doigts.",
+       "Du kannst jetzt von Hand auf einer Seite schreiben, die nie endet: Öffne Kursdateien, drücke Neue Notiz und wähle Endlose Leinwand. Mit zwei Fingern bewegst du dich und zoomst."
+      ],
+      [
+       "When you write by hand, press the chosen pen or tool again to put it away. Then you can read without drawing by accident.",
+       "Quando scrivi a mano, premi di nuovo la penna o lo strumento scelto per metterlo via. Così puoi leggere senza disegnare per sbaglio.",
+       "Quand tu écris à la main, appuie de nouveau sur le stylo ou l’outil choisi pour le ranger. Tu peux alors lire sans dessiner par erreur.",
+       "Wenn du von Hand schreibst, drücke noch einmal auf den gewählten Stift oder das Werkzeug, um es wegzulegen. Dann kannst du lesen, ohne aus Versehen zu zeichnen."
+      ]
+     ]
+    },
+    {
+     "name": [
+      "Calendar",
+      "Calendario",
+      "Calendrier",
+      "Kalender"
+     ],
+     "added": false,
+     "points": [
+      [
+       "Omnia now reminds you of exams and events before they start, and of to-dos at their time. What you planned for the day without a time comes in one message in the morning. To change or stop this, open Settings and press Notifications.",
+       "Ora Omnia ti ricorda gli esami e gli eventi prima che inizino, e le attività al loro orario. Ciò che hai in programma per la giornata senza un orario arriva in un solo messaggio al mattino. Per cambiare o disattivare i promemoria, apri Impostazioni e premi Notifiche.",
+       "Omnia te rappelle maintenant les examens et les événements avant qu’ils commencent, et les tâches à leur heure. Ce que tu as prévu pour la journée sans heure arrive dans un seul message le matin. Pour changer ou arrêter cela, ouvre Réglages et appuie sur Notifications.",
+       "Omnia erinnert dich jetzt an Prüfungen und Termine, bevor sie beginnen, und an To-dos zu ihrer Uhrzeit. Was du für den Tag ohne Uhrzeit geplant hast, kommt in einer einzigen Nachricht am Morgen. Um das zu ändern oder auszuschalten, öffne die Einstellungen und drücke auf Benachrichtigungen."
+      ]
+     ]
+    },
+    {
+     "name": [
+      "To-Do",
+      "Attività",
+      "Tâches",
+      "To-do"
+     ],
+     "added": false,
+     "points": [
+      [
+       "Write the day and time right into a new to-do, like “Read chapter 4 tomorrow 14:00”. Omnia puts it on that day for you.",
+       "Scrivi il giorno e l’ora direttamente in una nuova attività, per esempio “Leggere il capitolo 4 domani 14:00”. Omnia la mette in quel giorno per te.",
+       "Écris le jour et l’heure directement dans une nouvelle tâche, comme « Lire le chapitre 4 demain 14:00 ». Omnia la place ce jour-là pour toi.",
+       "Schreib Tag und Uhrzeit direkt in ein neues To-do, zum Beispiel „Kapitel 4 lesen morgen 14:00“. Omnia setzt es für dich auf diesen Tag."
+      ]
+     ]
+    },
+    {
+     "name": [
+      "Assignments",
+      "Compiti",
+      "Devoirs",
+      "Aufgaben"
+     ],
+     "added": false,
+     "points": [
+      [
+       "You can now delete an assignment: open it and press Delete. If it was a mistake, press Undo.",
+       "Ora puoi eliminare un compito: aprilo e premi Elimina. Se è stato un errore, premi Annulla.",
+       "Tu peux maintenant supprimer un devoir : ouvre-le et appuie sur Supprimer. Si c’était une erreur, appuie sur Annuler.",
+       "Du kannst eine Aufgabe jetzt löschen: Öffne sie und drücke Löschen. War es ein Versehen, drücke Rückgängig."
+      ],
+      [
+       "Press By date to see the assignments of all subjects in one list, with the most urgent on top.",
+       "Premi Per data per vedere i compiti di tutte le materie in un unico elenco, con i più urgenti in cima.",
+       "Appuie sur Par date pour voir les devoirs de toutes les matières dans une seule liste, les plus urgents en haut.",
+       "Drücke Nach Datum, um die Aufgaben aller Fächer in einer Liste zu sehen, die dringendsten oben."
+      ]
+     ]
+    },
+    {
+     "name": [
+      "Flashcards",
+      "Flashcard",
+      "Cartes mémoire",
+      "Lernkarten"
+     ],
+     "added": false,
+     "points": [
+      [
+       "You can now bring in cards from Quizlet, Anki or a table: open Flashcards, press Import and paste them or choose the file. Omnia shows you the cards before it saves them.",
+       "Ora puoi portare in Omnia le carte di Quizlet, di Anki o di una tabella: apri Flashcard, premi Importa e incollale o scegli il file. Omnia ti mostra le carte prima di salvarle.",
+       "Tu peux maintenant reprendre tes cartes de Quizlet, d’Anki ou d’un tableau : ouvre les cartes mémoire, appuie sur Importer, puis colle-les ou choisis le fichier. Omnia te montre les cartes avant de les enregistrer.",
+       "Du kannst jetzt Karten aus Quizlet, Anki oder einer Tabelle übernehmen: Öffne die Lernkarten, drücke auf Importieren und füge sie ein oder wähle die Datei. Omnia zeigt dir die Karten, bevor es sie speichert."
+      ],
+      [
+       "Put a picture on a flashcard, such as a diagram or a photo of your notes: press Add a picture under the question or the answer.",
+       "Metti un’immagine su una carta, per esempio uno schema o una foto dei tuoi appunti: premi Aggiungi un’immagine sotto la domanda o la risposta.",
+       "Mets une image sur une carte mémoire, par exemple un schéma ou une photo de tes notes : appuie sur Ajouter une image sous la question ou la réponse.",
+       "Gib einer Lernkarte ein Bild, zum Beispiel eine Skizze oder ein Foto deiner Notizen: Drücke unter der Frage oder der Antwort auf Bild hinzufügen."
+      ],
+      [
+       "Send a deck to a friend: press the three dots on it and choose Send to a friend. They get their own copy, without your results. Pictures on the cards are not sent yet.",
+       "Manda un mazzo a un amico: premi i tre puntini sul mazzo e scegli Invia a un amico. Riceve una copia tutta sua, senza i tuoi risultati. Le immagini sulle carte non vengono ancora inviate.",
+       "Envoie un paquet à un ami : appuie sur ses trois points et choisis Envoyer à un ami. Il reçoit sa propre copie, sans tes résultats. Les images sur les cartes ne sont pas encore envoyées.",
+       "Sende einen Stapel an Freunde: Drück auf seine drei Punkte und wähle An Freunde senden. Sie bekommen eine eigene Kopie, ohne deine Ergebnisse. Bilder auf den Karten werden noch nicht mitgesendet."
+      ]
+     ]
+    },
+    {
+     "name": [
+      "Exam prep",
+      "Preparazione esami",
+      "Préparation aux examens",
+      "Prüfungsvorbereitung"
+     ],
+     "added": false,
+     "points": [
+      [
+       "A new exam gets the name of its subject if you leave the title empty.",
+       "Un nuovo esame prende il nome della materia se lasci vuoto il titolo.",
+       "Un nouvel examen prend le nom de sa matière si tu laisses le titre vide.",
+       "Eine neue Prüfung bekommt den Namen ihres Fachs, wenn du den Titel leer lässt."
+      ]
+     ]
+    }
+   ]
   }
  ],
  "assets": {
   "arm64": {
-   "url": "https://github.com/eth4n-dev/omnia-releases/releases/download/v1.1.0/Omnia-darwin-arm64.zip",
-   "sha256": "eb5c433efc4de73d0350576663256734a287551cb8cac640b0649b35c22262eb",
-   "size": 142913387
+   "url": "https://github.com/eth4n-dev/omnia-releases/releases/download/v1.2.0/Omnia-darwin-arm64.zip",
+   "sha256": "f76b92ab9918ed858ad797ad3759688fa638b576b7f11063e62375f56fcfacc8",
+   "size": 159049765
   }
  }
 }
