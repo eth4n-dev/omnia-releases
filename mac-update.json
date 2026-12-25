@@ -1,23 +1,20 @@
 {
  "format": 1,
- "tag": "v1.2.0",
- "version": "1.2.0",
- "serial": 1798233398,
- "commit": "7f3a57db31692bc3a7b6afc14f5bdd5be0308424",
- "appHash": "327caf2d6fcfc67f0860664330bd5ce6eb545881fbf8544d8a6623fab60dddd2",
+ "tag": "v1.3.0",
+ "version": "1.3.0",
+ "serial": 1798238843,
+ "commit": "cb7cc8e3849ab636481f86054755b745369f5ecb",
+ "appHash": "be1baaa219e1de524ec79f0b69edbd00ea404c95628c8bdfdb09813ca851af76",
  "cloud": "https://viwfegnimysitemqkvcj.supabase.co",
- "builtAt": "2026-12-25T21:24:37.277Z",
+ "builtAt": "2026-12-25T22:58:50.733Z",
  "notes": [
-  "Handwriting: write on a page that never ends, and press a chosen tool again to put it away.",
-  "Reminders: Omnia tells you about exams, events and to-dos before they start.",
-  "Search: finds everything you wrote, also to-dos, events, flashcards and post-its.",
-  "Flashcards: add pictures, bring in cards from Quizlet or Anki, send a deck to a friend.",
-  "Reading a PDF: turn selected words or your highlights into flashcards.",
-  "To-dos: write the day and time right into a new one.",
-  "Folders: give your own folders a color.",
-  "Phones and tablets: Omnia fits the screen better.",
-  "Italian, French and German: hundreds more texts in your language.",
-  "Please update Omnia on every device you use, so no picture on a flashcard gets lost."
+  "Friends: make a group with a link, find a time to meet, and see who is studying right now.",
+  "Sharing: draw on an infinite canvas together, and invite someone to a note with a link.",
+  "News: the bell tells you when a friend changes something you share.",
+  "Calendar: send an event or an exam date to a friend.",
+  "Flashcards: pictures now go along when you send a deck, and you choose which highlight colors become cards.",
+  "Subjects: point at a long name in the list of pages to see all of it.",
+  "Please update Omnia on every device you use, so shared canvases open everywhere."
  ],
  "news": [
   {
@@ -525,10 +522,10 @@
        "Gib einer Lernkarte ein Bild, zum Beispiel eine Skizze oder ein Foto deiner Notizen: Drücke unter der Frage oder der Antwort auf Bild hinzufügen."
       ],
       [
-       "Send a deck to a friend: press the three dots on it and choose Send to a friend. They get their own copy, without your results. Pictures on the cards are not sent yet.",
-       "Manda un mazzo a un amico: premi i tre puntini sul mazzo e scegli Invia a un amico. Riceve una copia tutta sua, senza i tuoi risultati. Le immagini sulle carte non vengono ancora inviate.",
-       "Envoie un paquet à un ami : appuie sur ses trois points et choisis Envoyer à un ami. Il reçoit sa propre copie, sans tes résultats. Les images sur les cartes ne sont pas encore envoyées.",
-       "Sende einen Stapel an Freunde: Drück auf seine drei Punkte und wähle An Freunde senden. Sie bekommen eine eigene Kopie, ohne deine Ergebnisse. Bilder auf den Karten werden noch nicht mitgesendet."
+       "Send a deck to a friend: press the three dots on it and choose Send to a friend. They get their own copy, without your results.",
+       "Manda un mazzo a un amico: premi i tre puntini sul mazzo e scegli Invia a un amico. Riceve una copia tutta sua, senza i tuoi risultati.",
+       "Envoie un paquet à un ami : appuie sur ses trois points et choisis Envoyer à un ami. Il reçoit sa propre copie, sans tes résultats.",
+       "Sende einen Stapel an Freunde: Drück auf seine drei Punkte und wähle An Freunde senden. Sie bekommen eine eigene Kopie, ohne deine Ergebnisse."
       ]
      ]
     },
@@ -550,13 +547,134 @@
      ]
     }
    ]
+  },
+  {
+   "id": 5,
+   "pages": [
+    {
+     "name": [
+      "Dashboard",
+      "Panoramica",
+      "Tableau de bord",
+      "Übersicht"
+     ],
+     "added": false,
+     "points": [
+      [
+       "See which friends are studying right now: their names appear under the study timer on your Dashboard. Friends see you only if you want: press the people icon at the top, then turn on Show friends when I’m studying.",
+       "Guarda quali amici stanno studiando in questo momento: i loro nomi compaiono sotto il timer di studio nella dashboard. Gli amici ti vedono solo se lo vuoi: premi l’icona con le persone in alto, poi attiva Mostra agli amici quando studio.",
+       "Vois quels amis étudient en ce moment : leurs noms apparaissent sous le minuteur d’étude de ton tableau de bord. Tes amis ne te voient que si tu le veux : appuie sur l’icône avec les personnes en haut, puis active Montrer à mes amis quand j’étudie.",
+       "Sieh, welche Freunde gerade lernen: Ihre Namen stehen unter dem Lerntimer auf deinem Dashboard. Freunde sehen dich nur, wenn du das willst: Drücke oben auf das Symbol mit den Personen und schalte dann Freunden zeigen, wenn ich lerne ein."
+      ],
+      [
+       "A subject with a long name? Point at it in the list of pages, and it opens up to show the whole name.",
+       "Una materia ha un nome lungo? Passaci sopra con il puntatore nell’elenco delle pagine: si allarga e mostra il nome intero.",
+       "Une matière a un long nom ? Passe le pointeur dessus dans la liste des pages : elle s’élargit et montre le nom en entier.",
+       "Ein Fach hat einen langen Namen? Zeig in der Seitenliste darauf, und es wird breiter und zeigt den ganzen Namen."
+      ]
+     ]
+    },
+    {
+     "name": [
+      "Course files",
+      "File del corso",
+      "Fichiers du cours",
+      "Kursdateien"
+     ],
+     "added": false,
+     "points": [
+      [
+       "Invite someone to a note, even if they aren’t your friend on Omnia yet: open the note, press the person with a plus at the top and send them the link.",
+       "Invita qualcuno a una nota, anche se non è ancora tuo amico su Omnia: apri la nota, premi la persona con il più in alto e invia il link.",
+       "Invite quelqu’un dans une note, même si cette personne n’est pas encore ton amie sur Omnia : ouvre la note, appuie en haut sur la personne avec un plus et envoie le lien.",
+       "Lade jemanden zu einer Notiz ein, auch wenn ihr auf Omnia noch nicht befreundet seid: Öffne die Notiz, drück oben auf die Person mit dem Plus und schick den Link."
+      ],
+      [
+       "When a friend changes something you share, the bell tells you who and where, and the file gets a small dot. Press Mute if you don’t want to hear about it.",
+       "Quando un amico modifica qualcosa che condividi, la campanella ti dice chi e dove, e il file riceve un puntino. Premi Silenzia se non vuoi saperlo.",
+       "Quand un ami modifie quelque chose que vous partagez, la cloche te dit qui et où, et le fichier reçoit un petit point. Appuie sur Désactiver si tu ne veux pas le savoir.",
+       "Wenn ein Freund etwas Geteiltes ändert, sagt dir die Glocke, wer und wo, und die Datei bekommt einen kleinen Punkt. Drück auf Stummschalten, wenn du das nicht wissen willst."
+      ],
+      [
+       "Draw on an infinite canvas together with friends: open the canvas, press the person with a plus at the top and choose who. Press a friend’s name to jump to where they are.",
+       "Disegna con gli amici su una tela infinita: apri la tela, premi la persona con il più in alto e scegli con chi. Premi il nome di un amico per andare dove si trova.",
+       "Dessine avec tes amis sur une toile infinie : ouvre la toile, appuie sur la personne avec un plus en haut et choisis avec qui. Appuie sur le nom d’un ami pour aller là où il se trouve.",
+       "Zeichne mit Freunden auf einer endlosen Leinwand: Öffne die Leinwand, drücke oben auf die Person mit dem Plus und wähle, mit wem. Drücke auf den Namen eines Freundes, um dorthin zu springen, wo er gerade ist."
+      ],
+      [
+       "Turn on notifications on your phone, and it also tells you when a friend sends you something or changes a shared note, even while Omnia is closed. Open Settings, then Notifications, to switch this on or off.",
+       "Attiva le notifiche sul telefono: ti avvisa anche quando un amico ti invia qualcosa o modifica una nota condivisa, pure mentre Omnia è chiusa. Apri Impostazioni, poi Notifiche, per attivarlo o disattivarlo.",
+       "Active les notifications sur ton téléphone : il te prévient aussi quand un ami t’envoie quelque chose ou modifie une note partagée, même quand Omnia est fermée. Ouvre Réglages, puis Notifications, pour l’activer ou le désactiver.",
+       "Schalte die Benachrichtigungen auf deinem Handy ein: Es sagt dir auch Bescheid, wenn dir ein Freund etwas schickt oder eine geteilte Notiz ändert, selbst wenn Omnia geschlossen ist. Unter Einstellungen, dann Benachrichtigungen, schaltest du das ein oder aus."
+      ],
+      [
+       "If you highlight in several colors, you can now choose which colors become flashcards: press Flashcards from highlights and untick the ones you don’t want.",
+       "Se evidenzi in più colori, ora puoi scegliere quali colori diventano flashcard: premi Flashcard dalle evidenziazioni e togli la spunta a quelli che non vuoi.",
+       "Si tu surlignes en plusieurs couleurs, tu peux maintenant choisir lesquelles deviennent des cartes mémoire : appuie sur Cartes mémoire à partir des surlignages et décoche celles que tu ne veux pas.",
+       "Wenn du in mehreren Farben markierst, kannst du jetzt wählen, welche Farben zu Lernkarten werden: Drücke auf Lernkarten aus Markierungen und nimm das Häkchen bei den Farben weg, die du nicht willst."
+      ]
+     ]
+    },
+    {
+     "name": [
+      "Flashcards",
+      "Flashcard",
+      "Cartes mémoire",
+      "Lernkarten"
+     ],
+     "added": false,
+     "points": [
+      [
+       "When you send a deck to a friend, the pictures on its cards now go along too.",
+       "Quando mandi un mazzo a un amico, ora vengono inviate anche le immagini sulle carte.",
+       "Quand tu envoies un paquet à un ami, les images de ses cartes partent maintenant avec.",
+       "Wenn du Freunden einen Stapel sendest, gehen jetzt auch die Bilder auf den Karten mit."
+      ]
+     ]
+    },
+    {
+     "name": [
+      "Calendar",
+      "Calendario",
+      "Calendrier",
+      "Kalender"
+     ],
+     "added": false,
+     "points": [
+      [
+       "Meet a friend: press Find a time on the Friends page. Omnia shows when all of you are free, and your friend can accept with one press.",
+       "Incontra un amico: premi Trova un orario nella pagina Amici. Omnia mostra quando siete tutti liberi e il tuo amico può accettare con un tocco.",
+       "Pour voir un ami : appuie sur Trouver un moment sur la page Amis. Omnia montre quand tout le monde est libre, et ton ami peut accepter en appuyant une fois.",
+       "Triff einen Freund: Drück auf der Seite Freunde auf Zeit finden. Omnia zeigt, wann alle frei sind, und dein Freund kann mit einem Druck zusagen."
+      ],
+      [
+       "On the Friends page you see what you work on together, and which friends are free right now if they share their calendar.",
+       "Nella pagina Amici vedi a cosa lavorate insieme e quali amici sono liberi adesso, se condividono il calendario.",
+       "Sur la page Amis, tu vois ce que tu partages avec tes amis et, si leur calendrier est partagé, quels amis sont libres maintenant.",
+       "Auf der Seite Freunde siehst du, woran ihr gemeinsam arbeitet, und welche Freunde gerade frei sind, wenn sie ihren Kalender teilen."
+      ],
+      [
+       "Make a group for your course: press New group on the Friends page, then send its link to your class chat. Everyone who opens it can join. You can also change a group’s name now: press the three dots next to it.",
+       "Crea un gruppo per il tuo corso: premi Nuovo gruppo nella pagina Amici, poi manda il link nella chat del corso. Chi lo apre può entrare. Ora puoi anche cambiare il nome di un gruppo: premi i tre puntini accanto.",
+       "Crée un groupe pour ton cours : appuie sur Nouveau groupe sur la page Amis, puis envoie son lien dans le chat du cours. Toute personne qui l’ouvre peut rejoindre le groupe. Tu peux aussi changer le nom d’un groupe : appuie sur les trois points à côté.",
+       "Mach eine Gruppe für deinen Kurs: Drück auf der Seite Freunde auf Neue Gruppe und schick den Link in euren Chat. Wer ihn öffnet, kann beitreten. Du kannst jetzt auch den Namen einer Gruppe ändern: Drück auf die drei Punkte daneben."
+      ],
+      [
+       "Send an event or an exam date to a friend: open the event and press the small paper plane at the top, or press the three dots on an exam. Your friend can put it in their own calendar with one press.",
+       "Invia un evento o la data di un esame a un amico: apri l’evento e premi il piccolo aeroplanino di carta in alto, oppure premi i tre puntini su un esame. Il tuo amico può metterlo nel suo calendario con un tocco.",
+       "Envoie un événement ou une date d’examen à un ami : ouvre l’événement et appuie sur le petit avion en papier en haut, ou appuie sur les trois points d’un examen. Ton ami peut l’ajouter à son calendrier d’une simple pression.",
+       "Sende einem Freund einen Termin oder ein Prüfungsdatum: Öffne den Termin und drücke oben auf den kleinen Papierflieger, oder drücke bei einer Prüfung auf die drei Punkte. Dein Freund kann ihn mit einem Druck in seinen eigenen Kalender übernehmen."
+      ]
+     ]
+    }
+   ]
   }
  ],
  "assets": {
   "arm64": {
-   "url": "https://github.com/eth4n-dev/omnia-releases/releases/download/v1.2.0/Omnia-darwin-arm64.zip",
-   "sha256": "f76b92ab9918ed858ad797ad3759688fa638b576b7f11063e62375f56fcfacc8",
-   "size": 159049765
+   "url": "https://github.com/eth4n-dev/omnia-releases/releases/download/v1.3.0/Omnia-darwin-arm64.zip",
+   "sha256": "fe81befc08c3079ddb2bbbf478cde03d4d20220e3091e7d8da1f081898e5748f",
+   "size": 159093935
   }
  }
 }
