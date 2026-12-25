@@ -1,25 +1,311 @@
 {
  "format": 1,
- "tag": "v1.0.0",
- "version": "1.0.0",
- "serial": 1798127024,
- "commit": "7e80b291a72da41e62ff4dc80f2c15b2579268d9",
- "appHash": "f3ecd7075858865b34bf4b3ad525cfe9e9f587c68456c3363858b17877141209",
+ "tag": "v1.1.0",
+ "version": "1.1.0",
+ "serial": 1798156914,
+ "commit": "8b5619756de6e881827550993de194ddd9aa8ab4",
+ "appHash": "8b96d450900424fd5190d7a92b7b831be81d0eb76a43b25dfedfc1ebbe3b258f",
  "cloud": "https://viwfegnimysitemqkvcj.supabase.co",
- "builtAt": "2026-12-24T15:57:24.825Z",
+ "builtAt": "2026-12-25T00:15:02.558Z",
  "notes": [
-  "LaTeX: write .tex files with the PDF beside them, made on your own device.",
-  "Flashcards: a new page for decks of cards, with Study, Write and Match.",
-  "Post-its: a new page, a wall of short notes to move around and zoom in.",
-  "Dashboard: arrange blocks freely, with clocks, pictures, memos and shortcuts to any page.",
-  "Calendar and Exam prep: plan study blocks, and see each day up to an exam.",
-  "Sidebar: choose your pages, put it on the right, and let pages turn into icons when space is short."
+  "Dashboard: drag a block and the others move aside.",
+  "List of pages: put it in the order you like by dragging.",
+  "Calmer to use: windows fade away and lists slide into place.",
+  "Handwriting: pen strokes no longer break off.",
+  "Post-its: take back a mistake, make words bold, write lists.",
+  "Sudoku: start several games and finish them later.",
+  "New to Omnia: a shorter introduction, and you choose which pages you want.",
+  "Italian, French and German: many more texts in your language.",
+  "Please update Omnia on every device you use, so no unfinished Sudoku game gets lost."
+ ],
+ "news": [
+  {
+   "id": 1,
+   "pages": [
+    {
+     "name": [
+      "Flashcards",
+      "Flashcard",
+      "Cartes mémoire",
+      "Lernkarten"
+     ],
+     "added": true,
+     "points": [
+      [
+       "Flip cards, type the answers or match them against the clock. Omnia brings back the ones you forget.",
+       "Gira le carte, scrivi le risposte o abbinale contro il tempo. Omnia ripropone quelle che dimentichi.",
+       "Retourne les cartes, tape les réponses ou associe-les contre la montre. Omnia ramène celles que tu oublies.",
+       "Dreh Karten um, tipp die Antworten oder ordne sie gegen die Zeit zu. Omnia holt zurück, was du vergisst."
+      ],
+      [
+       "Press the three dots on a deck to edit it, add cards, start over or delete it.",
+       "Premi i tre puntini su un mazzo per modificarlo, aggiungere carte, ricominciare o eliminarlo.",
+       "Appuie sur les trois points d’un paquet pour le modifier, ajouter des cartes, recommencer ou le supprimer.",
+       "Drück auf die drei Punkte eines Stapels, um ihn zu bearbeiten, Karten hinzuzufügen, neu anzufangen oder ihn zu löschen."
+      ],
+      [
+       "Drag across several words to hide them together.",
+       "Trascina su più parole per nasconderle insieme.",
+       "Glisse sur plusieurs mots pour les cacher ensemble.",
+       "Zieh über mehrere Wörter, um sie zusammen zu verdecken."
+      ],
+      [
+       "Already have cards somewhere else? Omnia helps you bring them in, step by step.",
+       "Hai già delle carte altrove? Omnia ti aiuta a portarle qui, passo dopo passo.",
+       "Tu as déjà des cartes ailleurs ? Omnia t’aide à les apporter ici, étape par étape.",
+       "Hast du schon Karten woanders? Omnia hilft dir Schritt für Schritt, sie herzuholen."
+      ]
+     ]
+    },
+    {
+     "name": [
+      "Post-its",
+      "Post-it",
+      "Post-its",
+      "Haftnotizen"
+     ],
+     "added": true,
+     "points": [
+      [
+       "A wall for short notes. Put them anywhere, colour them and move them around.",
+       "Una parete per note brevi. Mettile dove vuoi, colorale e spostale.",
+       "Un mur pour de courtes notes. Place-les où tu veux, colore-les et déplace-les.",
+       "Eine Wand für kurze Notizen. Kleb sie überall hin, färb sie ein und verschieb sie."
+      ],
+      [
+       "Drag a post-it to move it, or drag the wall to look around.",
+       "Trascina un post-it per spostarlo, o la parete per guardarti intorno.",
+       "Fais glisser un post-it pour le déplacer, ou le mur pour t’y promener.",
+       "Zieh eine Haftnotiz, um sie zu verschieben, oder die Wand, um dich umzusehen."
+      ],
+      [
+       "A small map shows all your post-its.",
+       "Una piccola mappa mostra tutti i tuoi post-it.",
+       "Une petite carte montre tous tes post-its.",
+       "Eine kleine Karte zeigt alle deine Haftnotizen."
+      ]
+     ]
+    },
+    {
+     "name": [
+      "Dashboard",
+      "Panoramica",
+      "Tableau de bord",
+      "Übersicht"
+     ],
+     "added": false,
+     "points": [
+      [
+       "Add a button to your Dashboard that opens any page: press Customize, then Page shortcut.",
+       "Aggiungi alla panoramica un pulsante che apre qualsiasi pagina: premi Personalizza, poi Scorciatoia a una pagina.",
+       "Ajoute à ton tableau de bord un bouton qui ouvre n’importe quelle page : appuie sur Personnaliser, puis Raccourci vers une page.",
+       "Füge deiner Übersicht eine Schaltfläche hinzu, die jede Seite öffnet: Drück auf Anpassen, dann auf Seitenverknüpfung."
+      ],
+      [
+       "On a computer, the list of pages can also stand on the right: click it with the right mouse button.",
+       "Al computer l’elenco delle pagine può stare anche a destra: fai clic su di esso con il tasto destro del mouse.",
+       "Sur ordinateur, la liste des pages peut aussi se placer à droite : clique dessus avec le bouton droit de la souris.",
+       "Am Computer kann die Liste der Seiten auch rechts stehen: Klick sie mit der rechten Maustaste an."
+      ]
+     ]
+    },
+    {
+     "name": [
+      "Course files",
+      "File del corso",
+      "Fichiers du cours",
+      "Kursdateien"
+     ],
+     "added": false,
+     "points": [
+      [
+       "For those who write in LaTeX: type on one side and see the finished page on the other.",
+       "Per chi scrive in LaTeX: scrivi da un lato e vedi la pagina finita dall’altro.",
+       "Pour celles et ceux qui écrivent en LaTeX : tape d’un côté et vois la page finie de l’autre.",
+       "Für alle, die in LaTeX schreiben: Auf der einen Seite tippst du, auf der anderen siehst du die fertige Seite."
+      ],
+      [
+       "A LaTeX document, its PDF and its pictures stay together as one item.",
+       "Un documento LaTeX, il suo PDF e le sue immagini restano insieme come un unico elemento.",
+       "Un document LaTeX, son PDF et ses images restent ensemble comme un seul élément.",
+       "Ein LaTeX-Dokument, sein PDF und seine Bilder bleiben als ein Eintrag zusammen."
+      ],
+      [
+       "Name a new file right in the folder. Notes without a name ask for one.",
+       "Dai il nome a un nuovo file direttamente nella cartella. Le note senza nome te ne chiedono uno.",
+       "Nomme un nouveau fichier directement dans le dossier. Les notes sans nom en demandent un.",
+       "Benenne eine neue Datei direkt im Ordner. Notizen ohne Namen fragen danach."
+      ],
+      [
+       "Quick note is now called Markdown note.",
+       "La nota rapida ora si chiama nota Markdown.",
+       "La note rapide s’appelle maintenant note Markdown.",
+       "Die Schnellnotiz heißt jetzt Markdown-Notiz."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "pages": [
+    {
+     "name": [
+      "Dashboard",
+      "Panoramica",
+      "Tableau de bord",
+      "Übersicht"
+     ],
+     "added": false,
+     "points": [
+      [
+       "Arranging your Dashboard is easier: press Customize and drag a block, and the others move aside. On a phone or tablet, hold your finger on a block first.",
+       "Sistemare la panoramica è più facile: premi Personalizza e trascina un blocco, gli altri si spostano. Su telefono o tablet, tieni prima il dito sul blocco.",
+       "Organiser ton tableau de bord est plus facile : appuie sur Personnaliser et fais glisser un bloc, les autres s’écartent. Sur téléphone ou tablette, garde d’abord le doigt sur le bloc.",
+       "Die Übersicht lässt sich leichter ordnen: Drück auf Anpassen und zieh einen Block, die anderen machen Platz. Auf Handy oder Tablet hältst du zuerst den Finger auf den Block."
+      ],
+      [
+       "Put the list of pages in the order you like: just drag a page up or down. To save space, some can show only their small picture: press the pencil at the top.",
+       "Metti l’elenco delle pagine nell’ordine che preferisci: trascina una pagina in su o in giù. Per risparmiare spazio, alcune possono mostrare solo la loro piccola immagine: premi la matita in alto.",
+       "Mets la liste des pages dans l’ordre que tu veux : fais glisser une page vers le haut ou le bas. Pour gagner de la place, certaines peuvent n’afficher que leur petite image : appuie sur le crayon en haut.",
+       "Ordne die Liste der Seiten, wie du magst: Zieh eine Seite nach oben oder unten. Um Platz zu sparen, können einige nur ihr kleines Bild zeigen: Drück oben auf den Stift."
+      ]
+     ]
+    },
+    {
+     "name": [
+      "Course files",
+      "File del corso",
+      "Fichiers du cours",
+      "Kursdateien"
+     ],
+     "added": false,
+     "points": [
+      [
+       "Writing by hand with a pen works better: your strokes no longer break off.",
+       "Scrivere a mano con una penna funziona meglio: i tratti non si interrompono più.",
+       "Écrire à la main avec un stylet marche mieux : tes traits ne s’interrompent plus.",
+       "Mit einem Stift von Hand zu schreiben klappt besser: Deine Striche brechen nicht mehr ab."
+      ]
+     ]
+    },
+    {
+     "name": [
+      "Assignments",
+      "Compiti",
+      "Devoirs",
+      "Aufgaben"
+     ],
+     "added": false,
+     "points": [
+      [
+       "The reminder about a deadline now shows only when you point at the small dot, so it no longer covers other pages.",
+       "Il promemoria di una scadenza ora appare solo quando punti il piccolo punto, così non copre più le altre pagine.",
+       "Le rappel d’une échéance ne s’affiche plus que si tu pointes le petit point : il ne cache plus les autres pages.",
+       "Der Hinweis auf eine Frist erscheint nur noch, wenn du auf den kleinen Punkt zeigst, und verdeckt so keine anderen Seiten mehr."
+      ]
+     ]
+    },
+    {
+     "name": [
+      "Post-its",
+      "Post-it",
+      "Post-its",
+      "Haftnotizen"
+     ],
+     "added": false,
+     "points": [
+      [
+       "Made a mistake? Press Ctrl and Z together (⌘ and Z on a Mac) to take back your last step.",
+       "Hai sbagliato? Premi insieme Ctrl e Z (⌘ e Z sul Mac) per annullare l’ultimo passo.",
+       "Une erreur ? Appuie en même temps sur Ctrl et Z (⌘ et Z sur Mac) pour annuler la dernière action.",
+       "Vertan? Drück Strg und Z zusammen (⌘ und Z am Mac), um den letzten Schritt zurückzunehmen."
+      ],
+      [
+       "Make words bold or slanted, or write a list: start a line with a dash and a space.",
+       "Scrivi parole in grassetto o corsivo, oppure un elenco: inizia la riga con un trattino e uno spazio.",
+       "Mets des mots en gras ou en italique, ou écris une liste : commence la ligne par un tiret et une espace.",
+       "Schreib Wörter fett oder kursiv oder mach eine Liste: Beginne die Zeile mit einem Strich und einem Leerzeichen."
+      ],
+      [
+       "Moving around the wall with two fingers no longer takes you to another page by accident.",
+       "Muoverti sulla parete con due dita non ti porta più per sbaglio su un’altra pagina.",
+       "Te déplacer sur le mur avec deux doigts ne t’emmène plus par erreur sur une autre page.",
+       "Wenn du dich mit zwei Fingern über die Wand bewegst, landest du nicht mehr aus Versehen auf einer anderen Seite."
+      ]
+     ]
+    },
+    {
+     "name": [
+      "Sudoku",
+      "Sudoku",
+      "Sudoku",
+      "Sudoku"
+     ],
+     "added": false,
+     "points": [
+      [
+       "Start as many games as you like and finish them later. Press the × on a game to remove it.",
+       "Inizia tutte le partite che vuoi e finiscile più tardi. Premi la × su una partita per rimuoverla.",
+       "Commence autant de parties que tu veux et finis-les plus tard. Appuie sur le × d’une partie pour la supprimer.",
+       "Beginne so viele Spiele, wie du willst, und beende sie später. Drück auf das × eines Spiels, um es zu entfernen."
+      ],
+      [
+       "For the puzzle of the day, you now choose the kind of game. How hard it is stays a surprise.",
+       "Per il puzzle del giorno ora scegli tu il tipo di gioco. La difficoltà resta una sorpresa.",
+       "Pour la grille du jour, tu choisis maintenant le type de jeu. La difficulté reste une surprise.",
+       "Beim Tagesrätsel wählst du jetzt die Art des Spiels. Wie schwer es ist, bleibt eine Überraschung."
+      ],
+      [
+       "Large puzzles are easier to look at up close: make them bigger, then drag to move around.",
+       "I puzzle grandi si guardano meglio da vicino: ingrandiscili, poi trascina per spostarti.",
+       "Les grandes grilles se regardent mieux de près : agrandis-les, puis fais glisser pour te déplacer.",
+       "Große Rätsel lassen sich besser aus der Nähe ansehen: Vergrößere sie und zieh, um dich zu bewegen."
+      ],
+      [
+       "While you play, you can see how much of the puzzle you have filled in.",
+       "Mentre giochi vedi quanta parte del puzzle hai completato.",
+       "Pendant la partie, tu vois quelle part de la grille tu as remplie.",
+       "Beim Spielen siehst du, wie viel vom Rätsel du schon ausgefüllt hast."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "pages": [
+    {
+     "name": [
+      "Dashboard",
+      "Panoramica",
+      "Tableau de bord",
+      "Übersicht"
+     ],
+     "added": false,
+     "points": [
+      [
+       "Omnia feels calmer: windows fade away when you close them, and lists slide into place instead of jumping.",
+       "Omnia è più tranquilla da usare: le finestre sfumano quando le chiudi e gli elenchi scivolano al loro posto invece di saltare.",
+       "Omnia est plus agréable à regarder : les fenêtres s’effacent en douceur quand tu les fermes, et les listes glissent à leur place au lieu de sauter.",
+       "Omnia wirkt ruhiger: Fenster blenden sanft aus, wenn du sie schließt, und Listen gleiten an ihren Platz, statt zu springen."
+      ],
+      [
+       "If you use Omnia in Italian, French or German: many texts that were still in English are now in your language.",
+       "Se usi Omnia in italiano, francese o tedesco: molti testi che erano ancora in inglese ora sono nella tua lingua.",
+       "Si tu utilises Omnia en italien, en français ou en allemand : beaucoup de textes encore en anglais sont maintenant dans ta langue.",
+       "Wenn du Omnia auf Italienisch, Französisch oder Deutsch benutzt: Viele Texte, die noch auf Englisch waren, stehen jetzt in deiner Sprache."
+      ]
+     ]
+    }
+   ]
+  }
  ],
  "assets": {
   "arm64": {
-   "url": "https://github.com/eth4n-dev/omnia-releases/releases/download/v1.0.0/Omnia-darwin-arm64.zip",
-   "sha256": "4162000d1581d38ac4ac84b63c189c05b1b5fb6c3bc998fe9042fe7cb61177f7",
-   "size": 142855318
+   "url": "https://github.com/eth4n-dev/omnia-releases/releases/download/v1.1.0/Omnia-darwin-arm64.zip",
+   "sha256": "eb5c433efc4de73d0350576663256734a287551cb8cac640b0649b35c22262eb",
+   "size": 142913387
   }
  }
 }
