@@ -1,20 +1,21 @@
 {
  "format": 1,
- "tag": "v1.3.0",
- "version": "1.3.0",
- "serial": 1798238843,
- "commit": "cb7cc8e3849ab636481f86054755b745369f5ecb",
- "appHash": "be1baaa219e1de524ec79f0b69edbd00ea404c95628c8bdfdb09813ca851af76",
+ "tag": "v1.4.0",
+ "version": "1.4.0",
+ "serial": 1798406886,
+ "commit": "07b2b654939f45a71c4908bb7d5d391be5d5583c",
+ "appHash": "4e57246713cfc1333bf897bddb8c07750437342b546618ee7f534ec7662ca48d",
  "cloud": "https://viwfegnimysitemqkvcj.supabase.co",
- "builtAt": "2026-12-25T22:58:50.733Z",
+ "builtAt": "2026-12-27T21:43:10.780Z",
  "notes": [
-  "Friends: make a group with a link, find a time to meet, and see who is studying right now.",
-  "Sharing: draw on an infinite canvas together, and invite someone to a note with a link.",
-  "News: the bell tells you when a friend changes something you share.",
-  "Calendar: send an event or an exam date to a friend.",
-  "Flashcards: pictures now go along when you send a deck, and you choose which highlight colors become cards.",
-  "Subjects: point at a long name in the list of pages to see all of it.",
-  "Please update Omnia on every device you use, so shared canvases open everywhere."
+  "Word documents: read them right in Omnia, and open them in Word to edit.",
+  "Reading a PDF: annotations and slide notes have a fixed place next to your PDF, and you can make pages up to five times bigger.",
+  "Flashcards: keep your decks in folders, and study a whole folder at once.",
+  "Assignments: tick one off right in the list of all subjects.",
+  "Phones and tablets: Post-its is an endless wall, and To-Do and Assignments are calmer.",
+  "Your week: it comes as a notification on Sunday instead of taking up room on your Dashboard.",
+  "Your account: you can delete it yourself in Settings, under Data & account.",
+  "Please update Omnia on every device you use."
  ],
  "news": [
   {
@@ -335,10 +336,10 @@
        "Jede Fachseite zeigt jetzt die nächste Prüfung und die Lernkarten."
       ],
       [
-       "On Sundays and Mondays the Dashboard shows a short look back: what you did, what is still open and what comes next. Close it if you don’t need it.",
-       "La domenica e il lunedì la Panoramica mostra un breve riepilogo: cosa hai fatto, cosa resta da fare e cosa ti aspetta. Chiudilo se non ti serve.",
-       "Le dimanche et le lundi, le tableau de bord montre un court bilan : ce que tu as fait, ce qui reste à faire et ce qui vient ensuite. Ferme-le si tu n’en as pas besoin.",
-       "Sonntags und montags zeigt die Übersicht einen kurzen Rückblick: was du gemacht hast, was noch offen ist und was als Nächstes kommt. Schließ ihn, wenn du ihn nicht brauchst."
+       "On Sundays and Mondays Omnia offers you a short look back at your week: what you did, what is still open and what comes next.",
+       "La domenica e il lunedì Omnia ti propone un breve riepilogo della settimana: cosa hai fatto, cosa resta da fare e cosa ti aspetta.",
+       "Le dimanche et le lundi, Omnia te propose un court bilan de ta semaine : ce que tu as fait, ce qui reste à faire et ce qui vient ensuite.",
+       "Sonntags und montags bietet dir Omnia einen kurzen Rückblick auf deine Woche an: was du gemacht hast, was noch offen ist und was als Nächstes kommt."
       ],
       [
        "If something goes wrong, Omnia now tells you in plain words what happened, whether your work is safe and what you can do.",
@@ -592,7 +593,7 @@
       [
        "When a friend changes something you share, the bell tells you who and where, and the file gets a small dot. Press Mute if you don’t want to hear about it.",
        "Quando un amico modifica qualcosa che condividi, la campanella ti dice chi e dove, e il file riceve un puntino. Premi Silenzia se non vuoi saperlo.",
-       "Quand un ami modifie quelque chose que vous partagez, la cloche te dit qui et où, et le fichier reçoit un petit point. Appuie sur Désactiver si tu ne veux pas le savoir.",
+       "Quand un ami modifie quelque chose que tu partages, la cloche te dit qui et où, et le fichier reçoit un petit point. Appuie sur Désactiver si tu ne veux pas le savoir.",
        "Wenn ein Freund etwas Geteiltes ändert, sagt dir die Glocke, wer und wo, und die Datei bekommt einen kleinen Punkt. Drück auf Stummschalten, wenn du das nicht wissen willst."
       ],
       [
@@ -668,13 +669,281 @@
      ]
     }
    ]
+  },
+  {
+   "id": 6,
+   "pages": [
+    {
+     "name": [
+      "Dashboard",
+      "Panoramica",
+      "Tableau de bord",
+      "Übersicht"
+     ],
+     "added": false,
+     "points": [
+      [
+       "Something isn’t working? Open Settings and press Write an email at the bottom. Your email then goes to the people who make Omnia.",
+       "Qualcosa non funziona? Apri Impostazioni e premi Scrivi un’email in fondo. La tua email arriva a chi crea Omnia.",
+       "Quelque chose ne marche pas ? Ouvre Réglages et appuie sur Écrire un e-mail tout en bas. Ton message arrive chez les personnes qui créent Omnia.",
+       "Funktioniert etwas nicht? Öffne Einstellungen und drücke ganz unten auf E-Mail schreiben. Deine Nachricht geht an die Leute, die Omnia machen."
+      ],
+      [
+       "You can now delete your account yourself: open Settings, then Data & account, and press Delete account at the bottom. Everything in it is gone for good, so download a backup first if you want to keep something.",
+       "Ora puoi eliminare direttamente il tuo account: apri Impostazioni, poi Dati e account, e premi Elimina account in fondo. Tutto ciò che contiene sparisce per sempre, quindi scarica prima un backup se vuoi conservare qualcosa.",
+       "Tu peux maintenant supprimer ton compte toi-même : ouvre Réglages, puis Données et compte, et appuie sur Supprimer le compte tout en bas. Tout ce qu’il contient disparaît définitivement : télécharge d’abord une sauvegarde si tu veux garder quelque chose.",
+       "Du kannst dein Konto jetzt selbst löschen: Öffne Einstellungen, dann Daten und Konto, und drücke ganz unten auf Konto löschen. Alles darin ist dann endgültig weg. Lade also zuerst eine Sicherung herunter, wenn du etwas behalten willst."
+      ],
+      [
+       "Is someone bothering you? Open the Friends page, press the three dots next to their name and choose Report or Block. Once blocked, they can’t connect with you again.",
+       "Qualcuno ti dà fastidio? Apri la pagina Amici, premi i tre puntini accanto al suo nome e scegli Segnala o Blocca. Una volta bloccata, quella persona non può più collegarsi con te.",
+       "Quelqu’un t’embête ? Ouvre la page Amis, appuie sur les trois points à côté de son nom et choisis Signaler ou Bloquer. Une fois bloquée, cette personne ne peut plus se connecter avec toi.",
+       "Belästigt dich jemand? Öffne die Seite Freunde, drück auf die drei Punkte neben dem Namen und wähle Melden oder Blockieren. Danach kann sich diese Person nicht mehr mit dir verbinden."
+      ],
+      [
+       "When a friend sends you something, press the message itself to look at it first: Omnia opens the Friends page and lights it up for a moment. You can accept or decline later. Sudoku challenges now wait there too.",
+       "Quando un amico ti manda qualcosa, premi il messaggio stesso per guardarlo prima: Omnia apre la pagina Amici e lo illumina per un momento. Puoi accettare o rifiutare più tardi. Ora anche le sfide di Sudoku aspettano lì.",
+       "Quand un ami t’envoie quelque chose, appuie sur le message lui-même pour regarder d’abord : Omnia ouvre la page Amis et l’éclaire un instant. Tu peux accepter ou refuser plus tard. Les défis de Sudoku t’attendent maintenant aussi là.",
+       "Wenn dir jemand etwas schickt, drücke auf die Nachricht selbst, um es zuerst anzusehen: Omnia öffnet die Seite Freunde und hebt es kurz hervor. Annehmen oder ablehnen kannst du später. Auch Sudoku-Duelle warten jetzt dort."
+      ],
+      [
+       "The Subjects page is now one calm list: you see what is due and when your next class is. Press the plus to add a subject. To change the order, press the three dots and choose Change the order.",
+       "La pagina Materie ora è un unico elenco tranquillo: vedi le scadenze e quando è la prossima lezione. Premi il più per aggiungere una materia. Per cambiare l’ordine, premi i tre puntini e scegli Cambia l’ordine.",
+       "La page Matières est maintenant une seule liste, toute simple : tu vois ce qui est à rendre et quand est ton prochain cours. Appuie sur le plus pour ajouter une matière. Pour changer l’ordre, appuie sur les trois points et choisis Changer l’ordre.",
+       "Die Seite Fächer ist jetzt eine einzige ruhige Liste: Du siehst, was fällig ist und wann deine nächste Veranstaltung ist. Drücke das Plus, um ein Fach hinzuzufügen. Um die Reihenfolge zu ändern, drücke die drei Punkte und wähle Reihenfolge ändern."
+      ],
+      [
+       "On your phone, choose which pages are in the bar at the bottom: open the Menu and press Edit bar.",
+       "Sul telefono, scegli quali pagine stanno nella barra in basso: apri il Menu e premi Modifica barra.",
+       "Sur ton téléphone, choisis les pages de la barre du bas : ouvre le Menu et appuie sur Modifier la barre.",
+       "Wähle auf dem Handy, welche Seiten unten in der Leiste stehen: Öffne das Menü und drück auf Leiste bearbeiten."
+      ],
+      [
+       "In the iPhone and iPad app, slide your finger in from the left side of the screen to go back, and from the right side to go forward. Hold your iPad upright, and the page now has the whole screen. Press the button at the top left to bring in the list of pages, and tap beside it to put it away.",
+       "Nell’app per iPhone e iPad, fai scorrere il dito dal lato sinistro dello schermo per tornare indietro e dal lato destro per andare avanti. Tieni l’iPad in verticale e ora la pagina occupa tutto lo schermo. Premi il pulsante in alto a sinistra per far comparire l’elenco delle pagine e tocca accanto per chiuderlo.",
+       "Dans l’app pour iPhone et iPad, glisse ton doigt depuis le bord gauche de l’écran pour revenir en arrière, et depuis le bord droit pour avancer. Tiens ton iPad à la verticale, et la page occupe maintenant tout l’écran. Appuie sur le bouton en haut à gauche pour afficher la liste des pages, et touche à côté pour la fermer.",
+       "In der App für iPhone und iPad gehst du zurück, indem du mit dem Finger vom linken Bildschirmrand hereinwischst, und vom rechten Rand aus wieder vor. Halt dein iPad hochkant, und die Seite hat jetzt den ganzen Bildschirm. Drück oben links auf den Knopf, um die Liste der Seiten zu holen, und tipp daneben, um sie wieder zu schließen."
+      ],
+      [
+       "Your iPhone and iPad can now tell you about exams, to-dos and friends while Omnia is closed, and when your timer is up. Omnia asks you once if you want this: press Turn on. To change it later, open Settings and choose Notifications.",
+       "iPhone e iPad ora possono avvisarti di esami, attività e amici mentre Omnia è chiusa, e quando il timer è scaduto. Omnia ti chiede una sola volta se lo vuoi: premi Attiva. Per cambiarlo più tardi, apri Impostazioni e scegli Notifiche.",
+       "Ton iPhone et ton iPad peuvent maintenant te prévenir de tes examens, de tes tâches et des nouvelles de tes amis quand Omnia est fermé, et quand ton minuteur est terminé. Omnia te demande une seule fois si tu le veux : appuie sur Activer. Pour changer plus tard, ouvre Réglages et choisis Notifications.",
+       "Dein iPhone und iPad können dir jetzt von Prüfungen, To-dos und Freunden erzählen, während Omnia geschlossen ist, und Bescheid geben, wenn dein Timer abgelaufen ist. Omnia fragt dich einmal, ob du das willst: Drück auf Einschalten. Später änderst du es in den Einstellungen unter Benachrichtigungen."
+      ],
+      [
+       "Arranging your Dashboard is calmer on a phone: press Customize, hold a block and drag it where you want it. The blocks no longer jump up and down. The digital clock now has three looks: press the clock to change it.",
+       "Riordinare la Panoramica è più tranquillo sul telefono: premi Personalizza, tieni premuto un blocco e trascinalo dove vuoi. I blocchi non saltano più su e giù. L’orologio digitale ora ha tre aspetti: premi l’orologio per cambiarlo.",
+       "Organiser ton tableau de bord est plus calme sur un téléphone : appuie sur Personnaliser, garde le doigt sur un bloc et fais-le glisser où tu veux. Les blocs ne sautent plus de haut en bas. L’horloge numérique a maintenant trois styles : appuie sur l’horloge pour en changer.",
+       "Deine Übersicht auf dem Handy anzuordnen geht jetzt ruhiger: Drück auf Anpassen, halte einen Block gedrückt und zieh ihn an seinen Platz. Die Blöcke springen nicht mehr auf und ab. Die Digitaluhr hat jetzt drei Designs: Drück auf die Uhr, um es zu wechseln."
+      ],
+      [
+       "Timer now has its own page: press Timer in the list of pages. Click the hours, minutes or seconds and type a number, or turn the wheels on your phone. There is also a stopwatch, which never counts as study time. For the small timer, press Timer with the right mouse button, or hold your finger on it.",
+       "Il timer ora ha una pagina tutta sua: premi Timer nell’elenco delle pagine. Fai clic su ore, minuti o secondi e scrivi un numero, oppure fai girare le rotelle sul telefono. C’è anche un cronometro, che non conta mai come tempo di studio. Per il timer piccolo, premi Timer con il tasto destro del mouse o tienilo premuto con il dito.",
+       "Le minuteur a sa propre page : appuie sur Minuteur dans la liste des pages. Clique sur les heures, minutes ou secondes et tape un nombre, ou fais tourner les roulettes sur ton téléphone. Il y a aussi un chronomètre, qui ne compte jamais comme temps d’étude. Pour le petit minuteur, fais un clic droit sur Minuteur ou garde le doigt dessus.",
+       "Der Timer hat eine eigene Seite: Drück in der Seitenliste auf Timer. Klick auf Stunden, Minuten oder Sekunden und tippe eine Zahl, oder dreh auf dem Handy die Räder. Es gibt auch eine Stoppuhr, die nie als Lernzeit zählt. Den kleinen Timer öffnest du mit einem Rechtsklick auf Timer, oder du hältst den Finger darauf."
+      ],
+      [
+       "If you use Omnia in Italian, French or German: the help for signing in is now in your language too, and many other texts are clearer.",
+       "Se usi Omnia in italiano, francese o tedesco: ora anche l’aiuto per l’accesso è nella tua lingua e molti altri testi sono più chiari.",
+       "Si tu utilises Omnia en italien, en français ou en allemand : l’aide pour te connecter est maintenant aussi dans ta langue, et beaucoup d’autres textes sont plus clairs.",
+       "Wenn du Omnia auf Italienisch, Französisch oder Deutsch nutzt: Die Hilfe zum Anmelden gibt es jetzt auch in deiner Sprache, und viele andere Texte sind klarer."
+      ],
+      [
+       "Is small text hard to read? Omnia now follows the text size you choose on your iPhone or iPad, or in your browser’s settings: make it larger there, and it grows in Omnia too.",
+       "Fai fatica a leggere il testo piccolo? Ora Omnia segue la dimensione del testo che scegli su iPhone o iPad, o nelle impostazioni del browser: ingrandiscilo lì e crescerà anche in Omnia.",
+       "Tu as du mal à lire les petits textes ? Omnia suit maintenant la taille du texte choisie sur ton iPhone ou iPad, ou dans les réglages de ton navigateur : agrandis-la là-bas, et elle grandit aussi dans Omnia.",
+       "Ist kleiner Text schwer zu lesen? Omnia richtet sich jetzt nach der Textgröße, die du auf iPhone oder iPad oder in den Einstellungen deines Browsers wählst: Stell sie dort größer, und sie wächst auch in Omnia."
+      ]
+     ]
+    },
+    {
+     "name": [
+      "Assignments",
+      "Compiti",
+      "Devoirs",
+      "Aufgaben"
+     ],
+     "added": false,
+     "points": [
+      [
+       "Finished an assignment? Press the box in front of it, right in the list of all subjects.",
+       "Hai finito un compito? Premi la casella davanti al suo nome, direttamente nell’elenco di tutte le materie.",
+       "Tu as fini un devoir ? Appuie sur la case devant son nom, directement dans la liste de toutes les matières.",
+       "Mit einer Aufgabe fertig? Drück auf das Kästchen davor, direkt in der Liste aller Fächer."
+      ],
+      [
+       "To-Do and Assignments are calmer on your phone. Tap the circle when something is done, and tap an assignment to open it. Everything else, like showing only one subject, is behind the button with the small sliders at the top.",
+       "Attività e Compiti sono più ordinati sul telefono. Tocca il cerchio quando qualcosa è fatto e tocca un compito per aprirlo. Tutto il resto, come mostrare solo una materia, è dietro il pulsante con i piccoli cursori in alto.",
+       "Tâches et Devoirs sont plus calmes sur ton téléphone. Touche le cercle quand quelque chose est terminé, et touche un devoir pour l’ouvrir. Tout le reste, comme afficher une seule matière, se trouve derrière le bouton avec les petits curseurs en haut.",
+       "To-do und Aufgaben sind auf dem Handy jetzt ruhiger. Tippe auf den Kreis, wenn etwas erledigt ist, und auf eine Aufgabe, um sie zu öffnen. Alles andere, zum Beispiel nur ein Fach zeigen, steckt oben hinter dem Knopf mit den kleinen Reglern."
+      ]
+     ]
+    },
+    {
+     "name": [
+      "Course files",
+      "File del corso",
+      "Fichiers du cours",
+      "Kursdateien"
+     ],
+     "added": false,
+     "points": [
+      [
+       "Word documents now open right in Omnia: double-click one in Course files to read its pages. In the app on your computer, press Open to edit, change it in Word and save. Omnia then shows the new version. Omnia never changes the file itself. Earlier versions shows clean copies of how it was before.",
+       "I documenti Word ora si aprono direttamente in Omnia: fai doppio clic su uno nei File del corso per leggerne le pagine. Nell’app sul computer, premi Apri per modificare, cambialo in Word e salva. Omnia mostra poi la nuova versione. Omnia non modifica mai il file da sola. Versioni precedenti mostra copie pulite di com’era prima.",
+       "Les documents Word s’ouvrent maintenant directement dans Omnia : double-clique sur l’un d’eux dans Fichiers du cours pour lire ses pages. Dans l’app sur ton ordinateur, appuie sur Ouvrir pour modifier, change-le dans Word et enregistre. Omnia montre ensuite la nouvelle version. Omnia ne modifie jamais le fichier elle-même. Versions précédentes montre des copies intactes de ce qu’il était avant.",
+       "Word-Dokumente öffnen sich jetzt direkt in Omnia: Doppelklicke in den Kursdateien auf eines, um seine Seiten zu lesen. In der App auf deinem Computer drückst du Zum Bearbeiten öffnen, änderst es in Word und speicherst. Omnia zeigt dann die neue Version. Omnia ändert die Datei nie selbst. Frühere Versionen zeigt saubere Kopien davon, wie sie vorher war."
+      ],
+      [
+       "Two things now work as they should: downloading a backup when you have very long handwritten notes, and opening a PDF that a friend shares with you to work on together.",
+       "Due cose ora funzionano come devono: scaricare un backup quando hai note scritte a mano molto lunghe e aprire un PDF che un amico condivide con te per lavorarci insieme.",
+       "Deux choses fonctionnent maintenant comme il faut : télécharger une sauvegarde quand tu as de très longues notes manuscrites, et ouvrir un PDF qu’un ami partage avec toi pour y travailler ensemble.",
+       "Zwei Dinge funktionieren jetzt, wie sie sollen: eine Sicherung herunterladen, wenn du sehr lange handschriftliche Notizen hast, und ein PDF öffnen, das jemand mit dir teilt, um gemeinsam daran zu arbeiten."
+      ],
+      [
+       "While you read, press the plus next to the tabs to open another file. A small window shows the files of your subject right away, and your PDF stays in view. On the left you choose another subject. Press New note there or in a folder to start one right in that place. Your pens no longer cover the tabs or the page.",
+       "Mentre leggi, premi il più accanto alle schede per aprire un altro file. Una piccola finestra mostra subito i file della tua materia e il PDF resta visibile. A sinistra scegli un’altra materia. Premi Nuova nota lì o in una cartella per crearla proprio in quel punto. Scrivi il nome e premi Invio: si apre. Le penne non coprono più né le schede né la pagina.",
+       "Pendant ta lecture, appuie sur le plus à côté des onglets pour ouvrir un autre fichier. Une petite fenêtre montre les fichiers de ta matière, et ton PDF reste visible. À gauche, choisis une autre matière. Appuie sur Nouvelle note là ou dans un dossier pour la créer à cet endroit. Tape son nom et appuie sur Entrée : elle s’ouvre. Tes stylos ne cachent plus ni les onglets ni la page.",
+       "Drück beim Lesen auf das Plus neben den Tabs, um eine weitere Datei zu öffnen. Ein kleines Fenster zeigt gleich die Dateien deines Fachs, und dein PDF bleibt sichtbar. Links wählst du ein anderes Fach. Drück dort oder in einem Ordner auf Neue Notiz, um sie genau dort anzulegen. Tipp ihren Namen und drück Enter, dann öffnet sie sich. Deine Stifte verdecken weder die Tabs noch die Seite."
+      ],
+      [
+       "Comments in your PDFs are now called annotations, and they are always about something on the slide: select some words, press a highlight, or click a spot with the right mouse button, then press Annotate. All your comments are still there.",
+       "I commenti nei tuoi PDF ora si chiamano annotazioni e riguardano sempre qualcosa sulla slide: seleziona delle parole, premi un’evidenziazione o fai clic su un punto con il tasto destro del mouse, poi premi Annota. Tutti i tuoi commenti ci sono ancora.",
+       "Les commentaires dans tes PDF s’appellent maintenant annotations, et ils portent toujours sur quelque chose dans la diapositive : sélectionne des mots, appuie sur un passage surligné, ou clique sur un endroit avec le bouton droit de la souris, puis appuie sur Annoter. Tous tes commentaires sont encore là.",
+       "Kommentare in deinen PDFs heißen jetzt Anmerkungen und gehören immer zu etwas auf der Folie: Wähle ein paar Wörter aus, drücke auf eine Markierung oder klicke mit der rechten Maustaste auf eine Stelle, dann auf Anmerken. Alle deine Kommentare sind noch da."
+      ],
+      [
+       "Annotations and slide notes now have a fixed place next to your PDF, and under it on a phone. They are all in one list, slide by slide, and the list follows the slide you are looking at. Press the button with the page of text at the top to open or close it.",
+       "Le annotazioni e gli appunti sulle slide hanno ora un posto fisso accanto al PDF, e sotto sul telefono. Sono tutti in un solo elenco, slide per slide, e l’elenco segue la slide che stai guardando. Premi in alto il pulsante con il foglio di testo per aprirlo o chiuderlo.",
+       "Les annotations et les notes de diapositive ont maintenant une place fixe à côté de ton PDF, et en dessous sur un téléphone. Elles sont toutes dans une seule liste, diapositive par diapositive, et la liste suit la diapositive que tu regardes. Appuie en haut sur le bouton avec la page de texte pour l’ouvrir ou la fermer.",
+       "Anmerkungen und Foliennotizen haben jetzt einen festen Platz neben deinem PDF, auf dem Handy darunter. Sie stehen alle in einer Liste, Folie für Folie, und die Liste folgt der Folie, die du gerade ansiehst. Drücke oben auf den Knopf mit der Textseite, um sie zu öffnen oder zu schließen."
+      ],
+      [
+       "The button with the notebook at the top of a PDF starts a note about the slide you are looking at. Click the words of a note to change them, or beside the words to see what it belongs to.",
+       "Il pulsante con il quaderno in alto in un PDF inizia un appunto sulla slide che stai guardando. Fai clic sulle parole di un appunto per cambiarle, o accanto alle parole per vedere a cosa si riferisce.",
+       "Le bouton avec le carnet, en haut d’un PDF, commence une note sur la diapositive que tu regardes. Clique sur les mots d’une note pour les changer, ou à côté des mots pour voir à quoi elle se rapporte.",
+       "Der Knopf mit dem Notizbuch oben in einem PDF beginnt eine Notiz zu der Folie, die du gerade ansiehst. Klicke auf die Wörter einer Notiz, um sie zu ändern, oder neben die Wörter, um zu sehen, wozu sie gehört."
+      ],
+      [
+       "On a phone you can pull that list up by the small bar at its top until it fills the screen, to read everything you wrote. Pull it down again to see your PDF.",
+       "Sul telefono puoi tirare su quell’elenco dalla barretta in alto finché riempie lo schermo, per leggere tutto ciò che hai scritto. Tiralo di nuovo giù per vedere il PDF.",
+       "Sur un téléphone, tu peux tirer cette liste vers le haut par la petite barre du dessus jusqu’à ce qu’elle remplisse l’écran, pour lire tout ce que tu as écrit. Tire-la vers le bas pour revoir ton PDF.",
+       "Auf dem Handy kannst du diese Liste am kleinen Balken oben hochziehen, bis sie den Bildschirm füllt, und so alles lesen, was du geschrieben hast. Zieh sie wieder herunter, um dein PDF zu sehen."
+      ],
+      [
+       "The small pages on the left of a PDF now show what you wrote on them: your annotations, highlights and drawings. So you quickly find the slides you worked on. At the top there is now only the name of your file: point at it, or tap it on a phone, to see where the file is.",
+       "Le pagine piccole a sinistra di un PDF mostrano ora quello che ci hai scritto: annotazioni, evidenziazioni e disegni. Così ritrovi subito le slide su cui hai lavorato. In alto ora c’è solo il nome del file: passaci sopra con il puntatore, o toccalo sul telefono, per vedere dove si trova.",
+       "Les petites pages à gauche d’un PDF montrent maintenant ce que tu y as écrit : tes annotations, tes surlignages et tes dessins. Tu retrouves ainsi vite les diapositives sur lesquelles tu as travaillé. En haut, il n’y a plus que le nom de ton fichier : passe le pointeur dessus, ou touche-le sur un téléphone, pour voir où il se trouve.",
+       "Die kleinen Seiten links neben einem PDF zeigen jetzt, was du darauf geschrieben hast: deine Anmerkungen, Markierungen und Zeichnungen. So findest du die Folien, an denen du gearbeitet hast, schnell wieder. Oben steht jetzt nur noch der Name deiner Datei: Zeig darauf, oder tippe ihn auf dem Handy an, um zu sehen, wo sie liegt."
+      ],
+      [
+       "Make a PDF much bigger than before: up to five times. The words stay sharp, also on a phone.",
+       "Ingrandisci un PDF molto più di prima: fino a cinque volte. Le parole restano nitide, anche sul telefono.",
+       "Agrandis un PDF bien plus qu’avant : jusqu’à cinq fois. Les mots restent nets, aussi sur un téléphone.",
+       "Vergrößere ein PDF viel stärker als bisher: bis zum Fünffachen. Die Wörter bleiben scharf, auch auf dem Handy."
+      ],
+      [
+       "Making a flashcard from a PDF no longer covers the page. Select some words, press Flashcard, and write the card next to the PDF while you keep reading. You can select more words and press Front side or Back side to add them. After Add card you can go straight on with the next one.",
+       "Creare una flashcard da un PDF non copre più la pagina. Seleziona alcune parole, premi Flashcard e scrivi la carta accanto al PDF mentre continui a leggere. Puoi selezionare altre parole e premere Fronte o Retro per aggiungerle. Dopo Aggiungi carta puoi passare subito alla prossima.",
+       "Créer une carte mémoire à partir d’un PDF ne cache plus la page. Sélectionne des mots, appuie sur Carte mémoire et écris la carte à côté du PDF en continuant à lire. Tu peux sélectionner d’autres mots et appuyer sur Recto ou Verso pour les ajouter. Après Ajouter la carte, tu peux passer tout de suite à la suivante.",
+       "Eine Lernkarte aus einem PDF verdeckt die Seite nicht mehr. Markiere ein paar Wörter, drücke auf Lernkarte und schreibe die Karte neben dem PDF, während du weiterliest. Du kannst weitere Wörter markieren und mit Vorderseite oder Rückseite hinzufügen. Nach Karte hinzufügen kannst du gleich mit der nächsten weitermachen."
+      ],
+      [
+       "Adding a note to a slide while the PDF is made bigger now always takes you to the note, so you can write straight away. On a phone, the slide or the spot you are writing about stays in view above the keyboard.",
+       "Quando aggiungi un appunto a una slide con il PDF ingrandito, ora Omnia ti porta sempre all’appunto, così puoi scrivere subito. Sul telefono la slide, o il punto di cui scrivi, resta visibile sopra la tastiera.",
+       "Quand tu ajoutes une note à une diapositive alors que le PDF est agrandi, Omnia t’amène maintenant toujours à la note, et tu peux écrire tout de suite. Sur un téléphone, la diapositive ou l’endroit dont tu parles reste visible au-dessus du clavier.",
+       "Wenn du einer Folie eine Notiz hinzufügst, während das PDF vergrößert ist, bringt dich Omnia jetzt immer zur Notiz, und du kannst sofort schreiben. Auf dem Handy bleibt die Folie oder die Stelle, um die es geht, über der Tastatur sichtbar."
+      ],
+      [
+       "Writing a note together with a friend? The line your friend is typing in is theirs until they stop for a few seconds, so your words no longer get mixed up. Everywhere else you can go on writing.",
+       "Scrivi una nota insieme a un amico? La riga in cui sta scrivendo è sua finché non si ferma per qualche secondo, così le vostre parole non si mescolano più. In tutto il resto della nota puoi continuare a scrivere.",
+       "Tu écris une note avec un ami ? La ligne où il écrit est à lui jusqu’à ce qu’il s’arrête quelques secondes, et les mots ne se mélangent plus. Partout ailleurs, tu peux continuer à écrire.",
+       "Schreibst du eine Notiz mit einem Freund zusammen? Die Zeile, in der er gerade schreibt, gehört ihm, bis er ein paar Sekunden aufhört, und die Wörter geraten nicht mehr durcheinander. Überall sonst kannst du weiterschreiben."
+      ]
+     ]
+    },
+    {
+     "name": [
+      "Post-its",
+      "Post-it",
+      "Post-its",
+      "Haftnotizen"
+     ],
+     "added": false,
+     "points": [
+      [
+       "On your phone, Post-its is now the same endless wall as on your computer. Move it with one finger and pinch to zoom. Tap a post-it to write on it, or hold it for a moment and then drag it somewhere else. When you write, the keyboard comes up right away and the page stays where it is.",
+       "Sul telefono, Post-it è ora la stessa parete senza fine del computer. Spostala con un dito e pizzica per ingrandire. Tocca un post-it per scriverci, oppure tienilo premuto un momento e poi trascinalo altrove. Quando scrivi, la tastiera compare subito e la pagina resta dov’è.",
+       "Sur ton téléphone, Post-its est maintenant le même mur sans fin que sur ton ordinateur. Déplace-le avec un doigt et pince pour zoomer. Touche un post-it pour y écrire, ou maintiens-le un instant puis fais-le glisser ailleurs. Quand tu écris, le clavier apparaît tout de suite et la page ne bouge pas.",
+       "Auf dem Handy ist die Seite Haftnotizen jetzt dieselbe endlose Wand wie am Computer. Beweg sie mit einem Finger und zoome mit zwei Fingern. Tippe auf eine Haftnotiz, um darauf zu schreiben, oder halte sie kurz gedrückt und zieh sie dann woandershin. Beim Schreiben kommt die Tastatur sofort, und die Seite bleibt, wo sie ist."
+      ]
+     ]
+    },
+    {
+     "name": [
+      "Flashcards",
+      "Flashcard",
+      "Cartes mémoire",
+      "Lernkarten"
+     ],
+     "added": false,
+     "points": [
+      [
+       "Keep your flashcard decks in folders: press New folder, then drag decks into it, or press the three dots on a deck and choose Move. A folder can have its own color and hold more folders.",
+       "Tieni i tuoi mazzi di flashcard in cartelle: premi Nuova cartella e trascinaci i mazzi, oppure premi i tre puntini su un mazzo e scegli Sposta. Una cartella può avere un suo colore e contenere altre cartelle.",
+       "Range tes paquets de cartes dans des dossiers : appuie sur Nouveau dossier et glisses-y des paquets, ou appuie sur les trois points d’un paquet et choisis Déplacer. Un dossier peut avoir sa propre couleur et contenir d’autres dossiers.",
+       "Ordne deine Lernkarten-Stapel in Ordnern: Drück auf Neuer Ordner und zieh Stapel hinein, oder drück auf die drei Punkte eines Stapels und wähle Verschieben. Ein Ordner kann eine eigene Farbe haben und weitere Ordner enthalten."
+      ],
+      [
+       "Open a folder and press Study now to go through the cards of all its decks.",
+       "Apri una cartella e premi Studia ora per ripassare le carte di tutti i suoi mazzi.",
+       "Ouvre un dossier et appuie sur Étudier maintenant pour revoir les cartes de tous ses paquets.",
+       "Öffne einen Ordner und drück auf Jetzt lernen, um die Karten aller seiner Stapel durchzugehen."
+      ]
+     ]
+    },
+    {
+     "name": [
+      "Calendar",
+      "Calendario",
+      "Calendrier",
+      "Kalender"
+     ],
+     "added": false,
+     "points": [
+      [
+       "Does your course website offer a file with hand-in dates? Press Add, then Import calendar: a link there now takes you to the place that adds them as assignments.",
+       "Il sito del tuo corso offre un file con le scadenze di consegna? Premi Aggiungi e poi Importa calendario: un link ora ti porta dove si aggiungono come compiti.",
+       "Le site de ton cours propose un fichier avec les dates de rendu ? Appuie sur Ajouter, puis sur Importer un calendrier : un lien t’emmène maintenant là où elles s’ajoutent comme devoirs.",
+       "Bietet deine Kurswebsite eine Datei mit Abgabeterminen an? Drück auf Hinzufügen und dann auf Kalender importieren: Ein Link bringt dich jetzt dorthin, wo sie als Aufgaben hinzugefügt werden."
+      ]
+     ]
+    },
+    {
+     "name": [
+      "History",
+      "Cronologia",
+      "Historique",
+      "Verlauf"
+     ],
+     "added": false,
+     "points": [
+      [
+       "Your week no longer takes up room on your Dashboard. On Sunday it comes as a notification under the bell: press it to look back at your week. You also find it any day on the History page: press Your week.",
+       "La tua settimana non occupa più spazio nella Panoramica. La domenica arriva come notifica sotto la campanella: premila per rivedere la settimana. La trovi anche ogni giorno nella pagina Cronologia: premi La tua settimana.",
+       "Ta semaine ne prend plus de place sur le tableau de bord. Le dimanche, elle arrive comme une notification sous la cloche : appuie dessus pour revoir ta semaine. Tu la trouves aussi chaque jour sur la page Historique : appuie sur Ta semaine.",
+       "Deine Woche nimmt auf der Übersicht keinen Platz mehr weg. Am Sonntag kommt sie als Benachrichtigung unter der Glocke: Drück darauf, um auf deine Woche zurückzublicken. Du findest sie auch jeden Tag auf der Seite Verlauf: Drück auf Deine Woche."
+      ]
+     ]
+    }
+   ]
   }
  ],
  "assets": {
   "arm64": {
-   "url": "https://github.com/eth4n-dev/omnia-releases/releases/download/v1.3.0/Omnia-darwin-arm64.zip",
-   "sha256": "fe81befc08c3079ddb2bbbf478cde03d4d20220e3091e7d8da1f081898e5748f",
-   "size": 159093935
+   "url": "https://github.com/eth4n-dev/omnia-releases/releases/download/v1.4.0/Omnia-darwin-arm64.zip",
+   "sha256": "31f635332e5d57241628a3dfe7045acb38832f1232a187fd22fa40957bc5a3f0",
+   "size": 158636883
   }
  }
 }
