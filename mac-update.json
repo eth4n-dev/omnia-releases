@@ -1,20 +1,20 @@
 {
  "format": 1,
- "tag": "v1.4.0",
- "version": "1.4.0",
- "serial": 1798406886,
- "commit": "07b2b654939f45a71c4908bb7d5d391be5d5583c",
- "appHash": "4e57246713cfc1333bf897bddb8c07750437342b546618ee7f534ec7662ca48d",
+ "tag": "v1.5.0",
+ "version": "1.5.0",
+ "serial": 1798826259,
+ "commit": "335774552140c5987cfd6ef9239c24836eb932b0",
+ "appHash": "fbea9c4dd07d7e5f56e9d6623041e9d147351fcd2d61cecfefc33b7d3874419c",
  "cloud": "https://viwfegnimysitemqkvcj.supabase.co",
- "builtAt": "2026-12-27T21:43:10.780Z",
+ "builtAt": "2027-01-01T20:23:35.393Z",
  "notes": [
-  "Word documents: read them right in Omnia, and open them in Word to edit.",
-  "Reading a PDF: annotations and slide notes have a fixed place next to your PDF, and you can make pages up to five times bigger.",
-  "Flashcards: keep your decks in folders, and study a whole folder at once.",
-  "Assignments: tick one off right in the list of all subjects.",
-  "Phones and tablets: Post-its is an endless wall, and To-Do and Assignments are calmer.",
-  "Your week: it comes as a notification on Sunday instead of taking up room on your Dashboard.",
-  "Your account: you can delete it yourself in Settings, under Data & account.",
+  "Tasks: To-Do and Assignments now share one page, and it is calmer.",
+  "Calendar: plan when to study for each exam, and things that overlap stay easy to see.",
+  "Your notes: put pictures in them, and draw around the pages of a PDF on an infinite canvas.",
+  "Course files: put folders in your own order, and always see which folder you are in.",
+  "Friends: files, dates and challenges each have their own place. Plan a meeting by dragging it to where all of you are free.",
+  "Notifications: see when a friend is writing in something you share, even while Omnia is closed if you want.",
+  "Backups: one missing file no longer stops them, and you choose what to bring back.",
   "Please update Omnia on every device you use."
  ],
  "news": [
@@ -216,7 +216,7 @@
      "points": [
       [
        "Made a mistake? Press Ctrl and Z together (⌘ and Z on a Mac) to take back your last step.",
-       "Hai sbagliato? Premi insieme Ctrl e Z (⌘ e Z sul Mac) per annullare l’ultimo passo.",
+       "Hai sbagliato? Premi contemporaneamente Ctrl e Z (⌘ e Z sul Mac) per annullare l’ultimo passo.",
        "Une erreur ? Appuie en même temps sur Ctrl et Z (⌘ et Z sur Mac) pour annuler la dernière action.",
        "Vertan? Drück Strg und Z zusammen (⌘ und Z am Mac), um den letzten Schritt zurückzunehmen."
       ],
@@ -395,12 +395,6 @@
        "Hast du ein PDF markiert, kannst du aus allen Markierungen auf einmal Lernkarten machen: Öffne das Menü mit den drei Punkten und drücke Lernkarten aus Markierungen."
       ],
       [
-       "When you add several files at once, Omnia asks only once where to keep them.",
-       "Quando aggiungi più file insieme, Omnia chiede una volta sola dove metterli.",
-       "Quand tu ajoutes plusieurs fichiers à la fois, Omnia demande une seule fois où les ranger.",
-       "Wenn du mehrere Dateien auf einmal hinzufügst, fragt Omnia nur einmal, wohin sie sollen."
-      ],
-      [
        "Running out of space? Open Settings, then Data & account: there you see which files take up the most. Large photos you add now take up less space by themselves.",
        "Lo spazio sta finendo? Apri Impostazioni, poi Dati e account: lì vedi quali file ne occupano di più. Le foto grandi che aggiungi ora occupano meno spazio da sole.",
        "Tu manques de place ? Ouvre Réglages, puis Données et compte : tu y vois quels fichiers en prennent le plus. Les grandes photos que tu ajoutes prennent maintenant moins de place toutes seules.",
@@ -472,7 +466,7 @@
      "points": [
       [
        "Write the day and time right into a new to-do, like “Read chapter 4 tomorrow 14:00”. Omnia puts it on that day for you.",
-       "Scrivi il giorno e l’ora direttamente in una nuova attività, per esempio “Leggere il capitolo 4 domani 14:00”. Omnia la mette in quel giorno per te.",
+       "Scrivi il giorno e l’ora direttamente in una nuova attività, per esempio “Leggere il capitolo 4 domani 14:00”. Omnia la pianifica per quel giorno.",
        "Écris le jour et l’heure directement dans une nouvelle tâche, comme « Lire le chapitre 4 demain 14:00 ». Omnia la place ce jour-là pour toi.",
        "Schreib Tag und Uhrzeit direkt in ein neues To-do, zum Beispiel „Kapitel 4 lesen morgen 14:00“. Omnia setzt es für dich auf diesen Tag."
       ]
@@ -562,10 +556,10 @@
      "added": false,
      "points": [
       [
-       "See which friends are studying right now: their names appear under the study timer on your Dashboard. Friends see you only if you want: press the people icon at the top, then turn on Show friends when I’m studying.",
-       "Guarda quali amici stanno studiando in questo momento: i loro nomi compaiono sotto il timer di studio nella dashboard. Gli amici ti vedono solo se lo vuoi: premi l’icona con le persone in alto, poi attiva Mostra agli amici quando studio.",
-       "Vois quels amis étudient en ce moment : leurs noms apparaissent sous le minuteur d’étude de ton tableau de bord. Tes amis ne te voient que si tu le veux : appuie sur l’icône avec les personnes en haut, puis active Montrer à mes amis quand j’étudie.",
-       "Sieh, welche Freunde gerade lernen: Ihre Namen stehen unter dem Lerntimer auf deinem Dashboard. Freunde sehen dich nur, wenn du das willst: Drücke oben auf das Symbol mit den Personen und schalte dann Freunden zeigen, wenn ich lerne ein."
+       "See which friends are studying right now: their names appear under the study timer on your Dashboard. Friends see you only if you want: press the people icon at the top, then choose it for each friend.",
+       "Guarda quali amici stanno studiando in questo momento: i loro nomi compaiono sotto il timer di studio nella dashboard. Gli amici ti vedono solo se lo vuoi: premi l’icona con le persone in alto, poi scegli per ogni amico.",
+       "Vois quels amis étudient en ce moment : leurs noms apparaissent sous le minuteur d’étude de ton tableau de bord. Tes amis ne te voient que si tu le veux : appuie sur l’icône avec les personnes en haut, puis choisis pour chaque ami.",
+       "Sieh, welche Freunde gerade lernen: Ihre Namen stehen unter dem Lerntimer auf deinem Dashboard. Freunde sehen dich nur, wenn du das willst: Drücke oben auf das Symbol mit den Personen und wähle es dann für jeden Freund einzeln."
       ],
       [
        "A subject with a long name? Point at it in the list of pages, and it opens up to show the whole name.",
@@ -643,10 +637,10 @@
      "added": false,
      "points": [
       [
-       "Meet a friend: press Find a time on the Friends page. Omnia shows when all of you are free, and your friend can accept with one press.",
-       "Incontra un amico: premi Trova un orario nella pagina Amici. Omnia mostra quando siete tutti liberi e il tuo amico può accettare con un tocco.",
-       "Pour voir un ami : appuie sur Trouver un moment sur la page Amis. Omnia montre quand tout le monde est libre, et ton ami peut accepter en appuyant une fois.",
-       "Triff einen Freund: Drück auf der Seite Freunde auf Zeit finden. Omnia zeigt, wann alle frei sind, und dein Freund kann mit einem Druck zusagen."
+       "Meet a friend: press Plan a meeting on the Friends page. Omnia shows when all of you are free, and your friend can accept with one press.",
+       "Incontra un amico: premi Organizza un incontro nella pagina Amici. Omnia mostra quando siete tutti liberi e il tuo amico può accettare con un tocco.",
+       "Pour voir un ami : appuie sur Prévoir un rendez-vous sur la page Amis. Omnia montre quand tout le monde est libre, et ton ami peut accepter en appuyant une fois.",
+       "Triff einen Freund: Drück auf der Seite Freunde auf Treffen planen. Omnia zeigt, wann alle frei sind, und dein Freund kann mit einem Druck zusagen."
       ],
       [
        "On the Friends page you see what you work on together, and which friends are free right now if they share their calendar.",
@@ -937,13 +931,610 @@
      ]
     }
    ]
+  },
+  {
+   "id": 7,
+   "pages": [
+    {
+     "name": [
+      "Dashboard",
+      "Panoramica",
+      "Tableau de bord",
+      "Übersicht"
+     ],
+     "added": false,
+     "points": [
+      [
+       "Choose what each friend sees: open the Friends page and press the button next to their name. You can show them when you study, your calendar, both or nothing. New friends see nothing until you choose.",
+       "Scegli che cosa vede ogni amico: apri la pagina Amici e premi il pulsante accanto al nome. Puoi mostrare quando studi, il tuo calendario, entrambi o niente. I nuovi amici non vedono niente finché non scegli tu.",
+       "Choisis ce que voit chaque ami : ouvre la page Amis et appuie sur le bouton à côté de son nom. Tu peux montrer quand tu étudies, ton calendrier, les deux ou rien. Les nouveaux amis ne voient rien tant que tu n’as pas choisi.",
+       "Wähle, was jeder Freund sieht: Öffne die Seite Freunde und drücke auf den Knopf neben dem Namen. Du kannst zeigen, wann du lernst, deinen Kalender, beides oder nichts. Neue Freunde sehen nichts, bis du etwas auswählst."
+      ],
+      [
+       "A lecture, an exam or just some peace: press the bell at the top and turn on Do not disturb. Nothing pops up any more, and your reminders stay quiet on your phone too. Choose how long: until you turn it off, for one hour, or until tomorrow morning. Everything you missed waits under the bell.",
+       "Una lezione, un esame o solo un po’ di pace: premi la campanella in alto e attiva Non disturbare. Non appare più nulla, e i tuoi promemoria restano in silenzio anche sul telefono. Scegli per quanto tempo: finché non lo disattivi, per un’ora o fino a domani mattina. Tutto quello che ti sei perso aspetta sotto la campanella.",
+       "Un cours, un examen ou juste un peu de calme : appuie sur la cloche en haut et active Ne pas déranger. Plus rien ne s’affiche, et tes rappels restent silencieux sur ton téléphone aussi. Choisis combien de temps : jusqu’à ce que tu le désactives, pendant une heure ou jusqu’à demain matin. Tout ce que tu as manqué attend sous la cloche.",
+       "Eine Vorlesung, eine Prüfung oder einfach etwas Ruhe: Drücke oben auf die Glocke und schalte Nicht stören ein. Dann erscheint nichts mehr, und auch auf deinem Handy bleiben die Erinnerungen still. Wähle, wie lange: bis du es ausschaltest, eine Stunde lang oder bis morgen früh. Alles, was du verpasst hast, wartet unter der Glocke."
+      ],
+      [
+       "Search at the top now finds folders, study blocks, class notes, memos on your Dashboard and courses in Credits. It also looks inside assignment notes and checklists, flashcard hints and the names of old exams.",
+       "La ricerca in alto ora trova cartelle, blocchi di studio, note delle lezioni, promemoria nella Panoramica e corsi nei Crediti. Cerca anche nelle note e nelle liste di cose da fare dei compiti, nei suggerimenti delle flashcard e nei nomi dei vecchi esami.",
+       "La recherche en haut trouve maintenant les dossiers, les créneaux d’étude, les notes de cours, les mémos de ton Tableau de bord et les cours dans Crédits. Elle cherche aussi dans les notes et les listes de tâches des devoirs, les indices des cartes mémoire et les noms des anciens examens.",
+       "Die Suche oben findet jetzt Ordner, Lernblöcke, Unterrichtsnotizen, Notizzettel in deiner Übersicht und Kurse unter Kreditpunkte. Sie sucht auch in Notizen und Checklisten von Aufgaben, Hinweisen auf Lernkarten und Namen alter Prüfungen."
+      ],
+      [
+       "The subject page shows the next exam even if you only added it in Calendar. Press Flashcards there to see the decks for that subject.",
+       "La pagina della materia mostra il prossimo esame anche se l’hai aggiunto solo nel Calendario. Premi Flashcard per vedere i mazzi di quella materia.",
+       "La page de la matière montre le prochain examen même si tu l’as ajouté uniquement dans Calendrier. Appuie sur Cartes mémoire pour voir les paquets de cette matière.",
+       "Die Fachseite zeigt die nächste Prüfung auch dann, wenn du sie nur im Kalender hinzugefügt hast. Drücke dort auf Lernkarten, um die Stapel dieses Fachs zu sehen."
+      ],
+      [
+       "When you archive a subject, its to-dos, study blocks and events are now hidden from your daily pages too.",
+       "Quando archivi una materia, ora anche le sue attività, i blocchi di studio e gli eventi vengono nascosti dalle pagine che usi ogni giorno.",
+       "Quand tu archives une matière, ses tâches, ses créneaux d’étude et ses événements sont désormais masqués des pages que tu utilises chaque jour.",
+       "Wenn du ein Fach archivierst, werden jetzt auch seine To-dos, Lernblöcke und Termine auf deinen täglichen Seiten ausgeblendet."
+      ],
+      [
+       "If you delete a subject, its exam prep, the to-dos for its exams and its course results stay.",
+       "Se elimini una materia, la sua preparazione esami, le attività per i suoi esami e i risultati dei corsi rimangono.",
+       "Si tu supprimes une matière, sa préparation aux examens, les tâches de ses examens et les résultats de cours sont conservés.",
+       "Wenn du ein Fach löschst, bleiben seine Prüfungsvorbereitung, die To-dos für seine Prüfungen und seine Kursergebnisse erhalten."
+      ],
+      [
+       "Fewer notifications pop up at once. Those that can wait disappear sooner, but you can still find them under the bell.",
+       "Compaiono meno notifiche allo stesso tempo. Quelle che possono aspettare spariscono prima, ma le ritrovi sotto la campanella.",
+       "Moins de notifications apparaissent en même temps. Celles qui peuvent attendre disparaissent plus vite, mais tu les retrouves sous la cloche.",
+       "Es erscheinen weniger Benachrichtigungen gleichzeitig. Diejenigen, die warten können, verschwinden schneller, aber du findest sie weiterhin unter der Glocke."
+      ]
+     ]
+    },
+    {
+     "name": [
+      "Course files",
+      "File del corso",
+      "Fichiers du cours",
+      "Kursdateien"
+     ],
+     "added": false,
+     "points": [
+      [
+       "Two files belong together, like a sheet and its solution? Drag one onto the middle of the other and let go: they become one stack. Let go beside a file instead to change the order. When you select several files, the buttons for them now stand right above the files.",
+       "Due file vanno insieme, come una serie di esercizi e la sua soluzione? Trascina uno al centro dell’altro e lascialo: diventano una pila. Lascialo accanto a un file per cambiare invece l’ordine. Quando selezioni più file, i loro pulsanti ora stanno subito sopra i file.",
+       "Deux fichiers vont ensemble, comme une série d’exercices et son corrigé ? Fais glisser l’un au milieu de l’autre et lâche-le : ils forment une pile. Lâche-le à côté d’un fichier pour changer plutôt l’ordre. Quand tu sélectionnes plusieurs fichiers, leurs boutons sont maintenant juste au-dessus des fichiers.",
+       "Zwei Dateien gehören zusammen, wie ein Übungsblatt und seine Lösung? Zieh die eine auf die Mitte der anderen und lass los: Sie werden ein Stapel. Lass sie neben einer Datei los, um stattdessen die Reihenfolge zu ändern. Wenn du mehrere Dateien auswählst, stehen die Knöpfe dafür jetzt direkt über den Dateien."
+      ],
+      [
+       "Drop files anywhere in Course files and they stay right there. Omnia no longer asks which folder to use. To put them in a folder, open it first or drop them on it.",
+       "Trascina i file dove vuoi in File del corso e restano proprio lì. Omnia non chiede più quale cartella usare. Per metterli in una cartella, aprila prima oppure rilasciali sopra di essa.",
+       "Dépose des fichiers où tu veux dans Fichiers du cours et ils restent là. Omnia ne demande plus quel dossier utiliser. Pour les mettre dans un dossier, ouvre-le d’abord ou dépose-les dessus.",
+       "Zieh Dateien irgendwohin in die Kursdateien, und sie bleiben genau dort. Omnia fragt nicht mehr nach dem Ordner. Sollen sie in einen Ordner, öffne ihn zuerst oder leg sie darauf ab."
+      ],
+      [
+       "You can also drop a file on a subject’s page, or on the small window that opens when you press the plus next to the tabs. There it opens right away.",
+       "Puoi rilasciare un file anche sulla pagina di una materia, o sulla piccola finestra che si apre quando premi il più accanto alle schede. Da lì si apre subito.",
+       "Tu peux aussi déposer un fichier sur la page d’une matière, ou sur la petite fenêtre qui s’ouvre quand tu appuies sur le plus à côté des onglets. Là, il s’ouvre tout de suite.",
+       "Du kannst eine Datei auch auf die Seite eines Fachs ziehen oder auf das kleine Fenster, das sich öffnet, wenn du auf das Plus neben den Tabs drückst. Dort öffnet sie sich sofort."
+      ],
+      [
+       "Open or close the notes and annotations beside a PDF, and the page you are reading stays where it is.",
+       "Apri o chiudi gli appunti e le annotazioni accanto a un PDF: la pagina che stai leggendo resta al suo posto.",
+       "Ouvre ou ferme les notes et les annotations à côté d’un PDF : la page que tu lis reste à sa place.",
+       "Öffne oder schließe die Notizen und Anmerkungen neben einem PDF: Die Seite, die du gerade liest, bleibt, wo sie ist."
+      ],
+      [
+       "Write a note beside a PDF: press the notebook with the plus at the top. It goes on the slide you are looking at, even if you only scrolled there.",
+       "Scrivi un appunto accanto a un PDF: premi il quaderno con il più in alto. Va sulla slide che stai guardando, anche se ci sei arrivato solo scorrendo.",
+       "Écris une note à côté d’un PDF : appuie sur le carnet avec le plus en haut. Elle va sur la diapositive que tu regardes, même si tu as seulement fait défiler les pages.",
+       "Schreib eine Notiz neben einem PDF: Drücke oben auf das Notizbuch mit dem Plus. Sie kommt auf die Folie, die du gerade ansiehst, auch wenn du nur dorthin gescrollt hast."
+      ],
+      [
+       "Click anywhere in a handwritten note with the Text box tool and you start typing right there. The box grows with your words. The mouse pointer now shows the pen, the highlighter or the eraser you chose.",
+       "Clicca dove vuoi in una nota scritta a mano con lo strumento Casella di testo e inizi a scrivere proprio lì. La casella cresce con le tue parole. Il puntatore del mouse ora mostra la penna, l’evidenziatore o la gomma che hai scelto.",
+       "Clique où tu veux dans une note manuscrite avec l’outil Zone de texte et tu commences à écrire juste là. La zone grandit avec tes mots. Le pointeur de la souris montre maintenant le stylo, le surligneur ou la gomme que tu as choisis.",
+       "Klicke mit dem Werkzeug Textfeld irgendwo in eine handschriftliche Notiz und schreib genau dort los. Das Feld wächst mit deinen Wörtern. Der Mauszeiger zeigt jetzt den Stift, den Textmarker oder den Radierer, den du gewählt hast."
+      ],
+      [
+       "When the file you are reading belongs to a group, the folder button for all your files now stands beside the group button. You can open any other file straight away.",
+       "Quando il file che leggi fa parte di un gruppo, il pulsante con la cartella per tutti i tuoi file ora sta accanto a quello del gruppo. Puoi aprire subito qualsiasi altro file.",
+       "Quand le fichier que tu lis fait partie d’un groupe, le bouton dossier pour tous tes fichiers est maintenant à côté du bouton du groupe. Tu peux ouvrir tout de suite n’importe quel autre fichier.",
+       "Wenn die Datei, die du liest, zu einer Gruppe gehört, steht der Ordner-Knopf für alle deine Dateien jetzt neben dem Knopf der Gruppe. Du kannst sofort jede andere Datei öffnen."
+      ]
+     ]
+    },
+    {
+     "name": [
+      "Calendar",
+      "Calendario",
+      "Calendrier",
+      "Kalender"
+     ],
+     "added": false,
+     "points": [
+      [
+       "Adding an event is simpler: enter its title first. To make it an exam, presentation or deadline, open More options and choose Kind. You also find the location and notes there.",
+       "Aggiungere un evento è più semplice: inserisci prima il titolo. Per renderlo un esame, una presentazione o una scadenza, apri Altre opzioni e scegli Tipo. Lì trovi anche il luogo e le note.",
+       "Ajouter un événement est plus simple : saisis d’abord son titre. Pour en faire un examen, une présentation ou une échéance, ouvre Plus d’options et choisis Type. Tu y trouves aussi le lieu et les notes.",
+       "Einen Termin hinzuzufügen ist einfacher: Gib zuerst den Titel ein. Für eine Prüfung, eine Präsentation oder eine Frist öffne Weitere Optionen und wähle Art. Dort findest du auch den Ort und die Notizen."
+      ],
+      [
+       "When you add an exam with a subject in Calendar, it is also added to Exam prep unless you untick Also add to Exam prep. Open an existing exam event to add it there or go straight to its Exam prep page.",
+       "Quando aggiungi un esame con una materia nel Calendario, viene aggiunto anche alla Preparazione esami, a meno che tu non tolga la spunta da Aggiungi anche alla preparazione esami. Apri un esame già presente per aggiungerlo lì o andare direttamente alla sua pagina di preparazione.",
+       "Quand tu ajoutes un examen avec une matière dans Calendrier, il est aussi ajouté à Préparation aux examens, sauf si tu décoches Ajouter aussi à la préparation. Ouvre un examen déjà présent pour l’y ajouter ou aller directement à sa page de préparation.",
+       "Wenn du im Kalender eine Prüfung mit einem Fach hinzufügst, wird sie auch zur Prüfungsvorbereitung hinzugefügt, sofern du Auch zur Prüfungsvorbereitung hinzufügen nicht abwählst. Öffne einen bestehenden Prüfungstermin, um ihn dort hinzuzufügen oder direkt zu seiner Prüfungsseite zu gelangen."
+      ],
+      [
+       "If a friend sends you an exam date, you can add it to your calendar and Exam prep at once. Choose its subject and tick Also add to Exam prep.",
+       "Se un amico ti invia la data di un esame, puoi aggiungerla al Calendario e alla Preparazione esami allo stesso tempo. Scegli la materia e spunta Aggiungi anche alla preparazione esami.",
+       "Si un ami t’envoie une date d’examen, tu peux l’ajouter à Calendrier et à Préparation aux examens en même temps. Choisis sa matière et coche Ajouter aussi à la préparation.",
+       "Wenn dir ein Freund einen Prüfungstermin sendet, kannst du ihn gleichzeitig zum Kalender und zur Prüfungsvorbereitung hinzufügen. Wähle das Fach und setze das Häkchen bei Auch zur Prüfungsvorbereitung hinzufügen."
+      ],
+      [
+       "Drag the top edge of a timed event, to-do or study block to change when it starts without changing its end time. The bottom edge still changes when it ends.",
+       "Trascina il bordo superiore di un evento, un’attività o un blocco di studio con orario per cambiare l’inizio senza spostare la fine. Il bordo inferiore cambia ancora l’orario di fine.",
+       "Fais glisser le bord supérieur d’un événement, d’une tâche ou d’un créneau d’étude avec un horaire pour changer son début sans déplacer sa fin. Le bord inférieur change toujours l’heure de fin.",
+       "Ziehe den oberen Rand eines Termins, To-dos oder Lernblocks mit Uhrzeit, um den Beginn zu ändern, ohne das Ende zu verschieben. Am unteren Rand änderst du weiterhin das Ende."
+      ]
+     ]
+    },
+    {
+     "name": [
+      "History",
+      "Cronologia",
+      "Historique",
+      "Verlauf"
+     ],
+     "added": false,
+     "points": [
+      [
+       "Open History to see which flashcard decks you studied each day and how many cards you reviewed. You can show just Flashcards and open a deck from there.",
+       "Apri Cronologia per vedere quali mazzi di flashcard hai studiato ogni giorno e quante carte hai ripassato. Puoi mostrare solo le Flashcard e aprire un mazzo da lì.",
+       "Ouvre Historique pour voir quels paquets de cartes mémoire tu as étudiés chaque jour et combien de cartes tu as révisées. Tu peux afficher uniquement les Cartes mémoire et ouvrir un paquet depuis cette page.",
+       "Öffne Verlauf, um zu sehen, welche Lernkartenstapel du an welchem Tag gelernt und wie viele Karten du wiederholt hast. Du kannst nur Lernkarten anzeigen und von dort einen Stapel öffnen."
+      ]
+     ]
+    },
+    {
+     "name": [
+      "Exam prep",
+      "Preparazione esami",
+      "Préparation aux examens",
+      "Prüfungsvorbereitung"
+     ],
+     "added": false,
+     "points": [
+      [
+       "Study blocks now count towards your exam’s study time. You see the planned time and the time already studied on the exam cards. Blocks also appear in By day.",
+       "I blocchi di studio ora contano nel tempo di studio per il tuo esame. Sulle schede degli esami vedi il tempo pianificato e quello già studiato. I blocchi appaiono anche in Per giorno.",
+       "Les créneaux d’étude comptent maintenant dans le temps d’étude de ton examen. Tu vois le temps prévu et le temps déjà étudié sur les fiches d’examen. Les créneaux apparaissent aussi dans Par jour.",
+       "Lernblöcke zählen jetzt zur Lernzeit für deine Prüfung. Auf den Prüfungskarten siehst du die geplante und die bereits gelernte Zeit. Die Blöcke erscheinen auch unter Nach Tag."
+      ],
+      [
+       "Assignments you kept for exam prep are now listed under Materials for the subject's exam. Open that list and press Add to keep one with the exam.",
+       "I compiti che hai tenuto per la preparazione esami ora compaiono sotto Materiali nell’esame della materia. Apri quella lista e premi Aggiungi per tenerne uno con l’esame.",
+       "Les devoirs que tu as gardés pour la préparation aux examens sont maintenant listés sous Documents pour l’examen de la matière. Ouvre cette liste et appuie sur Ajouter pour en garder un avec l’examen.",
+       "Aufgaben, die du für die Prüfung aufgehoben hast, findest du jetzt unter Materialien bei der Prüfung des Fachs. Öffne die Liste und drücke auf Hinzufügen, um eine bei der Prüfung abzulegen."
+      ],
+      [
+       "Add flashcard decks to an exam’s Materials, just like files and assignments. You can open them there and see how many cards are ready to study.",
+       "Aggiungi mazzi di flashcard ai Materiali di un esame, proprio come file e compiti. Puoi aprirli da lì e vedere quante carte sono pronte da studiare.",
+       "Ajoute des paquets de cartes mémoire aux Documents d’un examen, comme les fichiers et les devoirs. Tu peux les ouvrir depuis cette page et voir combien de cartes sont prêtes à étudier.",
+       "Füge Lernkartenstapel zu den Materialien einer Prüfung hinzu, genau wie Dateien und Aufgaben. Du kannst sie dort öffnen und sehen, wie viele Karten zum Lernen bereit sind."
+      ],
+      [
+       "Open an exam and its name now stands at the top with the help button. On a phone the name has its own line, so it has more space.",
+       "Apri un esame e il suo nome ora compare in alto con il pulsante di aiuto. Sul telefono il nome ha una riga tutta sua, così ha più spazio.",
+       "Ouvre un examen : son nom apparaît désormais en haut avec le bouton d’aide. Sur un téléphone, le nom a sa propre ligne et donc plus de place.",
+       "Öffne eine Prüfung: Ihr Name steht jetzt oben neben der Hilfeschaltfläche. Auf dem Handy hat der Name eine eigene Zeile und damit mehr Platz."
+      ]
+     ]
+    },
+    {
+     "name": [
+      "Flashcards",
+      "Flashcard",
+      "Cartes mémoire",
+      "Lernkarten"
+     ],
+     "added": false,
+     "points": [
+      [
+       "Use your browser’s Back and Forward buttons to move between flashcard decks and folders.",
+       "Usa i pulsanti Indietro e Avanti del browser per spostarti tra i mazzi di flashcard e le cartelle.",
+       "Utilise les boutons Retour et Suivant de ton navigateur pour passer d’un paquet de cartes mémoire ou d’un dossier à l’autre.",
+       "Nutze die Schaltflächen Zurück und Vorwärts deines Browsers, um zwischen Lernkartenstapeln und Ordnern zu wechseln."
+      ],
+      [
+       "When you open a deck that already has cards, you see the cards first. Press Add cards if you want to write more, and Done to put the form away.",
+       "Quando apri un mazzo che contiene già delle carte, vedi prima le carte. Premi Aggiungi carte se vuoi scriverne altre e Completato per chiudere il modulo.",
+       "Quand tu ouvres un paquet qui contient déjà des cartes, tu vois d’abord les cartes. Appuie sur Ajouter des cartes si tu veux en écrire d’autres, puis sur Terminé pour masquer le formulaire.",
+       "Wenn du einen Stapel öffnest, der bereits Karten enthält, siehst du zuerst die Karten. Drücke auf Karten hinzufügen, wenn du weitere schreiben möchtest, und auf Erledigt, um das Formular zu schliessen."
+      ],
+      [
+       "Flashcards of archived subjects are now out of the way. To see them, open Flashcards and press Show archived decks at the top.",
+       "Le flashcard delle materie archiviate ora non sono più in mezzo. Per vederle, apri Flashcard e premi Mostra mazzi archiviati in alto.",
+       "Les cartes des matières archivées ne te gênent plus. Pour les voir, ouvre Cartes mémoire et appuie en haut sur Afficher les paquets archivés.",
+       "Lernkarten archivierter Fächer sind jetzt aus dem Weg. Um sie zu sehen, öffne Lernkarten und drücke oben auf archivierte Stapel anzeigen."
+      ]
+     ]
+    },
+    {
+     "name": [
+      "Credits",
+      "Crediti",
+      "Crédits",
+      "Kreditpunkte"
+     ],
+     "added": false,
+     "points": [
+      [
+       "When you remove a degree, course or plan in Credits, Omnia now shows what you are removing in its own confirmation window.",
+       "Quando rimuovi un percorso di studi, un corso o un piano nei Crediti, Omnia ora ti mostra cosa stai rimuovendo in una sua finestra di conferma.",
+       "Quand tu supprimes un cursus, un cours ou un plan dans Crédits, Omnia te montre maintenant ce que tu supprimes dans sa propre fenêtre de confirmation.",
+       "Wenn du unter Kreditpunkte einen Studiengang, einen Kurs oder einen Plan entfernst, zeigt dir Omnia in einem eigenen Bestätigungsfenster, was du entfernst."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "pages": [
+    {
+     "name": [
+      "Dashboard",
+      "Panoramica",
+      "Tableau de bord",
+      "Übersicht"
+     ],
+     "added": false,
+     "points": [
+      [
+       "What you plan for a day is now called a to-do everywhere, also in the calendar and on the subject pages.",
+       "Quello che pianifichi per un giorno ora si chiama attività ovunque, anche nel calendario e nelle pagine delle materie.",
+       "Ce que tu prévois pour un jour s’appelle maintenant une tâche partout, aussi dans le calendrier et sur les pages des matières.",
+       "Was du für einen Tag planst, heißt jetzt überall To-do, auch im Kalender und auf den Fachseiten."
+      ],
+      [
+       "Put a block anywhere on your Dashboard, also on the right with nothing beside it: press Customize and drag it.",
+       "Metti un blocco dove vuoi nella tua Panoramica, anche a destra senza niente accanto: premi Personalizza e trascinalo.",
+       "Place un bloc où tu veux sur ton tableau de bord, même à droite sans rien à côté : appuie sur Personnaliser et fais-le glisser.",
+       "Setze einen Block irgendwo auf deine Übersicht, auch rechts ohne etwas daneben: Drücke Anpassen und ziehe ihn dorthin."
+      ]
+     ]
+    },
+    {
+     "name": [
+      "Course files",
+      "File del corso",
+      "Fichiers du cours",
+      "Kursdateien"
+     ],
+     "added": false,
+     "points": [
+      [
+       "Files without a subject are now in a folder called No subject. Before, it was called Other PDFs. Your files are all still there. In the app on your computer, the folder in your Omnia folder gets the new name too.",
+       "I file senza materia ora sono in una cartella chiamata Nessuna materia. Prima si chiamava Altri PDF. I tuoi file ci sono ancora tutti. Nell’app sul computer cambia nome anche la cartella dentro la tua cartella Omnia: lì si chiama No subject.",
+       "Les fichiers sans matière sont maintenant dans un dossier appelé Aucune matière. Avant, il s’appelait Autres PDF. Tes fichiers sont tous encore là. Dans l’app sur ton ordinateur, le dossier dans ton dossier Omnia change aussi de nom : il s’y appelle No subject.",
+       "Dateien ohne Fach liegen jetzt in einem Ordner namens Kein Fach. Vorher hieß er Andere PDFs. Deine Dateien sind alle noch da. In der App auf dem Computer bekommt auch der Ordner in deinem Omnia-Ordner einen neuen Namen: Dort heißt er No subject."
+      ],
+      [
+       "The files of all assignments of a subject are now under Assignment files. Before, it was called Assignment PDFs.",
+       "I file di tutti i compiti di una materia ora sono sotto File dei compiti. Prima si chiamava PDF dei compiti.",
+       "Les fichiers de tous les devoirs d’une matière sont maintenant sous Fichiers des devoirs. Avant, cela s’appelait PDF des devoirs.",
+       "Die Dateien aller Aufgaben eines Fachs findest du jetzt unter Aufgabendateien. Vorher hieß das Aufgaben-PDFs."
+      ],
+      [
+       "When you delete a subject, you can keep its files and notes. They move into a folder with the subject’s name, for example Analysis [deleted].",
+       "Quando elimini una materia, puoi tenere i suoi file e le sue note. Finiscono in una cartella con il nome della materia, per esempio Analysis [eliminata].",
+       "Quand tu supprimes une matière, tu peux garder ses fichiers et notes. Ils vont dans un dossier portant le nom de la matière, par exemple Analysis [supprimée].",
+       "Wenn du ein Fach löschst, kannst du seine Dateien und Notizen behalten. Sie kommen in einen Ordner mit dem Namen des Fachs, zum Beispiel Analysis [gelöscht]."
+      ],
+      [
+       "When you copy many files into your Omnia folder on your computer, they now show up right away. Omnia sends them to your account in the background, and you can already open them.",
+       "Quando copi molti file nella cartella Omnia del tuo computer, ora compaiono subito. Omnia li invia al tuo account in secondo piano e puoi già aprirli.",
+       "Quand tu copies beaucoup de fichiers dans le dossier Omnia de ton ordinateur, ils apparaissent maintenant tout de suite. Omnia les envoie à ton compte en arrière-plan, et tu peux déjà les ouvrir.",
+       "Wenn du viele Dateien in den Omnia-Ordner auf deinem Computer kopierst, erscheinen sie jetzt sofort. Omnia schickt sie im Hintergrund an dein Konto, und du kannst sie schon öffnen."
+      ]
+     ]
+    },
+    {
+     "name": [
+      "Calendar",
+      "Calendario",
+      "Calendrier",
+      "Kalender"
+     ],
+     "added": false,
+     "points": [
+      [
+       "To write something about a class, click the class and press Take notes. The small text box below is gone. If you wrote in one, your text is still there: press Turn into a note to keep writing in a real note.",
+       "Per scrivere qualcosa su una lezione, fai clic sulla lezione e premi Prendi appunti. Il piccolo riquadro sotto non c’è più. Se ci avevi scritto, il testo c’è ancora: premi Trasforma in appunti per continuare in una vera nota.",
+       "Pour écrire quelque chose sur un cours, clique sur le cours et appuie sur Prendre des notes. La petite zone de texte en dessous a disparu. Si tu y avais écrit, ton texte est encore là : appuie sur Transformer en note pour continuer dans une vraie note.",
+       "Um etwas zu einem Termin zu schreiben, klicke darauf und drücke Notizen machen. Das kleine Textfeld darunter gibt es nicht mehr. Hast du dort etwas geschrieben, ist dein Text noch da: Drücke In eine Notiz umwandeln, um in einer richtigen Notiz weiterzuschreiben."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "pages": [
+    {
+     "name": [
+      "Dashboard",
+      "Panoramica",
+      "Tableau de bord",
+      "Übersicht"
+     ],
+     "added": false,
+     "points": [
+      [
+       "Start and pause your study timer from the side panel or file viewer.",
+       "Avvia e metti in pausa il timer di studio dal pannello laterale o dal lettore di file.",
+       "Démarre et mets en pause ton minuteur d’étude dans le panneau latéral ou le lecteur de fichiers.",
+       "Starte und pausiere deinen Lerntimer in der Seitenleiste oder im Dateibetrachter."
+      ]
+     ]
+    },
+    {
+     "name": [
+      "Course files",
+      "File del corso",
+      "Fichiers du cours",
+      "Kursdateien"
+     ],
+     "added": false,
+     "points": [
+      [
+       "Put a PDF on an infinite canvas to write and draw around its pages: press Add PDF on a canvas, drop a PDF onto it, or choose Open on a canvas from a PDF’s menu.",
+       "Metti un PDF su una lavagna infinita per scrivere e disegnare intorno alle sue pagine: premi Aggiungi PDF su una lavagna, trascinaci sopra un PDF o scegli Apri su una lavagna dal menu di un PDF.",
+       "Mets un PDF sur un tableau infini pour écrire et dessiner autour de ses pages : appuie sur Ajouter un PDF sur un tableau, dépose un PDF dessus ou choisis Ouvrir sur un tableau dans le menu d’un PDF.",
+       "Lege eine PDF auf eine unendliche Zeichenfläche und schreibe und zeichne rund um ihre Seiten: Drücke auf einer Zeichenfläche auf PDF hinzufügen, zieh eine PDF darauf oder wähle im Menü einer PDF Auf Zeichenfläche öffnen."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "pages": [
+    {
+     "name": [
+      "Dashboard",
+      "Panoramica",
+      "Tableau de bord",
+      "Übersicht"
+     ],
+     "added": false,
+     "points": [
+      [
+       "Pin a post-it and it shows on your Dashboard, where you can also write on it. Open Post-its and press the pin on one.",
+       "Fissa un post-it e lo vedi nella Panoramica, dove puoi anche scriverci sopra. Apri Post-it e premi la puntina su uno di essi.",
+       "Épingle un post-it et il apparaît sur ton tableau de bord, où tu peux aussi écrire dessus. Ouvre Post-its et appuie sur l’épingle de l’un d’eux.",
+       "Hefte eine Haftnotiz an, und sie steht in deiner Übersicht. Dort kannst du auch darauf schreiben. Öffne Haftnotizen und drücke bei einer auf die Nadel."
+      ],
+      [
+       "Your Dashboard can now show your next exam and the flashcards that are ready. Press Customize to add them.",
+       "La Panoramica ora può mostrare il tuo prossimo esame e le flashcard pronte. Premi Personalizza per aggiungerli.",
+       "Ton tableau de bord peut maintenant montrer ton prochain examen et les cartes mémoire prêtes. Appuie sur Personnaliser pour les ajouter.",
+       "Deine Übersicht kann jetzt deine nächste Prüfung und die fälligen Lernkarten zeigen. Drücke auf Anpassen, um sie hinzuzufügen."
+      ],
+      [
+       "Press Start new session to time your studying from zero. Press a subject to say what you are studying, or just ignore it. You can also do this from the list of pages or while you read a file.",
+       "Premi Nuova sessione per misurare il tempo di studio da zero. Premi una materia per dire cosa studi, oppure lascia perdere. Puoi farlo anche dall’elenco delle pagine o mentre leggi un file.",
+       "Appuie sur Nouvelle session pour mesurer ton temps d’étude à partir de zéro. Appuie sur une matière pour dire ce que tu étudies, ou ignore ce choix. Tu peux aussi le faire depuis la liste des pages ou en lisant un fichier.",
+       "Drücke auf Neue Sitzung, um deine Lernzeit ab null zu messen. Drücke auf ein Fach, um zu sagen, was du lernst, oder lass es einfach. Das geht auch in der Liste der Seiten oder während du eine Datei liest."
+      ],
+      [
+       "Want some quiet? Press the bell at the top, then the small moon. To stop notifications only while you read a file, open Settings, then Notifications. They wait until you close the file.",
+       "Vuoi un po’ di silenzio? Premi la campanella in alto, poi la piccola luna. Per fermare le notifiche solo mentre leggi un file, apri Impostazioni, poi Notifiche. Aspettano finché non chiudi il file.",
+       "Envie de calme ? Appuie sur la cloche en haut, puis sur la petite lune. Pour arrêter les notifications seulement quand tu lis un fichier, ouvre Réglages, puis Notifications. Elles attendent que tu fermes le fichier.",
+       "Du willst Ruhe? Drücke oben auf die Glocke und dann auf den kleinen Mond. Sollen die Benachrichtigungen nur beim Lesen einer Datei warten, öffne Einstellungen und dann Benachrichtigungen. Sie kommen, wenn du die Datei schließt."
+      ],
+      [
+       "Each subject page now has three tabs: what comes next, its files and its tasks. Click a subject’s name on your Dashboard, in Tasks or in Flashcards to go there.",
+       "Ogni pagina di una materia ora ha tre schede: cosa viene dopo, i suoi file e le sue attività. Clicca sul nome di una materia nella Panoramica, in Attività o nelle Flashcard per aprirla.",
+       "Chaque page de matière a maintenant trois onglets : ce qui vient ensuite, ses fichiers et ses tâches. Clique sur le nom d’une matière dans ton tableau de bord, dans Tâches ou dans Cartes mémoire pour y aller.",
+       "Jede Fachseite hat jetzt drei Tabs: was als Nächstes kommt, ihre Dateien und ihre To-dos. Klicke in deiner Übersicht, unter To-dos oder bei den Lernkarten auf den Namen eines Fachs, um sie zu öffnen."
+      ],
+      [
+       "Restoring a backup no longer has to change your Dashboard. Open Settings, then Data & account, press Restore backup and tick what you want back. Everything else stays as it is.",
+       "Ripristinare un backup non deve più cambiare la tua Panoramica. Apri Impostazioni, poi Dati e account, premi Ripristina backup e spunta quello che rivuoi. Tutto il resto rimane com’è.",
+       "Restaurer une sauvegarde ne change plus forcément ton tableau de bord. Ouvre Réglages, puis Données et compte, appuie sur Restaurer une sauvegarde et coche ce que tu veux retrouver. Tout le reste ne change pas.",
+       "Eine Sicherung wiederherzustellen muss deine Übersicht nicht mehr verändern. Öffne Einstellungen, dann Daten und Konto, drücke auf Sicherung wiederherstellen und kreuze an, was du zurückhaben möchtest. Alles andere bleibt, wie es ist."
+      ],
+      [
+       "A backup no longer stops when one file is missing. Omnia saves everything else and tells you the name of the missing file.",
+       "Un backup non si ferma più se manca un file. Omnia salva tutto il resto e ti dice il nome del file che manca.",
+       "Une sauvegarde ne s’arrête plus quand un fichier manque. Omnia enregistre tout le reste et te dit le nom du fichier manquant.",
+       "Eine Sicherung bricht nicht mehr ab, wenn eine Datei fehlt. Omnia sichert alles andere und nennt dir die fehlende Datei."
+      ],
+      [
+       "Messages at the bell now wait for you: they stay until you are back in Omnia to see them.",
+       "I messaggi della campanella ora ti aspettano: restano finché non torni in Omnia e li vedi.",
+       "Les messages de la cloche t’attendent maintenant : ils restent jusqu’à ce que tu reviennes dans Omnia et que tu les voies.",
+       "Nachrichten an der Glocke warten jetzt auf dich: Sie bleiben, bis du wieder in Omnia bist und sie siehst."
+      ]
+     ]
+    },
+    {
+     "name": [
+      "To-Do",
+      "Attività",
+      "Tâches",
+      "To-do"
+     ],
+     "added": false,
+     "points": [
+      [
+       "To-Do and Assignments now share one page called Tasks. Switch between the two at the top of the page. Nothing was deleted.",
+       "Attività e Compiti ora stanno in una sola pagina, chiamata Attività. Passa dall’una all’altra in alto nella pagina. Non è stato eliminato nulla.",
+       "Tâches et Devoirs partagent maintenant une seule page, appelée Tâches. Passe de l’une à l’autre en haut de la page. Rien n’a été supprimé.",
+       "To-do und Aufgaben teilen sich jetzt eine Seite namens To-dos. Oben auf der Seite wechselst du zwischen beiden. Nichts wurde gelöscht."
+      ],
+      [
+       "The To-Do page is calmer. Press All to-dos at the top to see only one topic or one subject. Press Overdue to see what is late.",
+       "La pagina Attività è più ordinata. Premi Tutte le attività in alto per vedere solo un argomento o una materia. Premi In ritardo per vedere che cosa è in ritardo.",
+       "La page des tâches est plus calme. Appuie sur Toutes les tâches en haut pour ne voir qu’un thème ou qu’une matière. Appuie sur En retard pour voir ce qui est en retard.",
+       "Die To-do-Seite ist ruhiger. Drücke oben auf Alle To-dos, um nur ein Thema oder ein Fach zu sehen. Drücke auf Überfällig, um zu sehen, was zu spät ist."
+      ],
+      [
+       "To-dos on the To-Do page now use the free space beside them, so long ones are easier to read.",
+       "Le attività ora usano lo spazio libero accanto, così quelle lunghe si leggono meglio.",
+       "Les tâches utilisent maintenant la place libre à côté d’elles : les plus longues se lisent mieux.",
+       "To-dos nutzen jetzt den freien Platz daneben, so lassen sich lange leichter lesen."
+      ],
+      [
+       "Want only one of them, or two separate pages as before? Open Settings, then Appearance.",
+       "Ne vuoi solo una, o due pagine separate come prima? Apri Impostazioni, poi Aspetto.",
+       "Tu n’en veux qu’une, ou deux pages séparées comme avant ? Ouvre Réglages, puis Apparence.",
+       "Du möchtest nur eines davon oder wieder zwei getrennte Seiten? Öffne Einstellungen und dann Darstellung."
+      ]
+     ]
+    },
+    {
+     "name": [
+      "Calendar",
+      "Calendario",
+      "Calendrier",
+      "Kalender"
+     ],
+     "added": false,
+     "points": [
+      [
+       "Set aside time to study for each of your exams, right in the calendar. Press Study plan, choose an exam above the week, then click when you want to study for it. Press Study plan again for the normal calendar.",
+       "Riserva del tempo per studiare per ogni tuo esame, direttamente nel calendario. Premi Piano di studio, scegli un esame sopra la settimana e clicca sull’orario in cui vuoi studiare. Premi di nuovo Piano di studio per tornare al calendario normale.",
+       "Réserve du temps pour réviser chacun de tes examens, directement dans le calendrier. Appuie sur Plan d’étude, choisis un examen au-dessus de la semaine, puis clique sur le moment où tu veux réviser. Appuie encore sur Plan d’étude pour revenir au calendrier normal.",
+       "Reserviere dir direkt im Kalender Lernzeit für jede deiner Prüfungen. Drücke auf Lernplan, wähle über der Woche eine Prüfung und klicke dann auf die Zeit, zu der du dafür lernen willst. Drücke noch einmal auf Lernplan für den normalen Kalender."
+      ],
+      [
+       "Things that overlap in your calendar now lie on top of each other, so each keeps more space. On a computer, point at one to see all of it, while the others stay in sight beside it.",
+       "Gli impegni che si sovrappongono nel calendario ora stanno uno sopra l’altro, così ognuno ha più spazio. Sul computer, passa il puntatore su uno per vederlo tutto, mentre gli altri restano visibili di fianco.",
+       "Les éléments qui se chevauchent dans ton calendrier sont maintenant posés l’un sur l’autre, et chacun a plus de place. Sur un ordinateur, passe le pointeur sur l’un d’eux pour le voir en entier, pendant que les autres restent visibles à côté.",
+       "Was sich im Kalender überschneidet, liegt jetzt übereinander und hat so mehr Platz. Zeige am Computer auf einen Eintrag, um ihn ganz zu sehen. Die anderen bleiben daneben sichtbar."
+      ],
+      [
+       "Adding a class is quicker: open Settings, then Timetable, click a free time and choose the subject. To correct the time, press Change time.",
+       "Aggiungere una lezione è più veloce: apri Impostazioni, poi Orario, fai clic su un orario libero e scegli la materia. Per correggere l’orario, premi Cambia orario.",
+       "Ajouter un cours est plus rapide : ouvre Réglages, puis Emploi du temps, clique sur une heure libre et choisis la matière. Pour corriger l’heure, appuie sur Modifier l’heure.",
+       "Eine Veranstaltung ist schneller eingetragen: Öffne Einstellungen, dann Stundenplan, klick auf eine freie Zeit und wähl das Fach. Um die Zeit zu ändern, drück auf Uhrzeit ändern."
+      ],
+      [
+       "Plan a meeting with friends or a whole group: press Plan a meeting on the Friends page and choose a day. You see your hours and theirs side by side, and drag the meeting to where all of you are free.",
+       "Organizza un incontro con gli amici o con un gruppo intero: premi Organizza un incontro nella pagina Amici e scegli un giorno. Vedi i tuoi impegni e i loro uno accanto all’altro e trascini l’incontro dove siete tutti liberi.",
+       "Prévois un rendez-vous avec tes amis ou tout un groupe : appuie sur Prévoir un rendez-vous sur la page Amis et choisis un jour. Tu vois tes heures et les leurs côte à côte, et tu fais glisser le rendez-vous là où tout le monde est libre.",
+       "Plane ein Treffen mit Freunden oder einer ganzen Gruppe: Drücke auf der Seite Freunde auf Treffen planen und wähle einen Tag. Du siehst deine und ihre Zeiten nebeneinander und ziehst das Treffen dorthin, wo alle frei sind."
+      ]
+     ]
+    },
+    {
+     "name": [
+      "Course files",
+      "File del corso",
+      "Fichiers du cours",
+      "Kursdateien"
+     ],
+     "added": false,
+     "points": [
+      [
+       "You can now put pictures in all your notes. Press the picture button at the top, or Insert and then Picture, or paste a picture you copied. On a phone you can also take a photo. Friends you share the note with see the pictures too.",
+       "Ora puoi mettere immagini in tutti i tuoi appunti. Premi il pulsante dell’immagine in alto, oppure Inserisci e poi Immagine, o incolla un’immagine che hai copiato. Sul telefono puoi anche scattare una foto. Anche gli amici con cui condividi l’appunto vedono le immagini.",
+       "Tu peux maintenant mettre des images dans toutes tes notes. Appuie sur le bouton image en haut, ou sur Insérer puis Image, ou colle une image que tu as copiée. Sur un téléphone, tu peux aussi prendre une photo. Les amis avec qui tu partages la note voient aussi les images.",
+       "Du kannst jetzt Bilder in alle deine Notizen einfügen. Drücke oben auf den Bildknopf oder auf Einfügen und dann Bild, oder füge ein kopiertes Bild ein. Auf dem Handy kannst du auch ein Foto machen. Freunde, mit denen du die Notiz teilst, sehen die Bilder auch."
+      ],
+      [
+       "The infinite canvas now has a small map in the corner on a computer, like your Post-its. Drag in it to move around.",
+       "La tela infinita ora ha una piccola mappa nell’angolo sul computer, come i tuoi Post-it. Trascina al suo interno per spostarti.",
+       "La toile infinie a maintenant une petite carte dans le coin sur un ordinateur, comme tes Post-its. Fais glisser dedans pour te déplacer.",
+       "Die endlose Leinwand hat am Computer jetzt eine kleine Karte in der Ecke, wie deine Haftnotizen. Ziehe darin, um dich zu bewegen."
+      ],
+      [
+       "Press a link to a file in one of your notes, and the file opens in a new tab.",
+       "Premi il link a un file in una delle tue note e il file si apre in una nuova scheda.",
+       "Appuie sur un lien vers un fichier dans une de tes notes, et le fichier s’ouvre dans un nouvel onglet.",
+       "Drücke in einer deiner Notizen auf einen Link zu einer Datei, und die Datei öffnet sich in einem neuen Tab."
+      ],
+      [
+       "Course files now has one New button: press it to start a note, make a folder or add files.",
+       "File del corso ora ha un solo pulsante Nuovo: premilo per iniziare una nota, creare una cartella o aggiungere file.",
+       "Fichiers du cours a maintenant un seul bouton Nouveau : appuie dessus pour commencer une note, créer un dossier ou ajouter des fichiers.",
+       "Unter Kursdateien gibt es jetzt nur noch den Knopf Neu: Drücke darauf, um eine Notiz zu beginnen, einen Ordner anzulegen oder Dateien hinzuzufügen."
+      ],
+      [
+       "At the top of Course files you now see which folder is inside which. Press one to go back to it.",
+       "In cima a File del corso ora vedi quale cartella sta dentro quale. Premine una per tornarci.",
+       "En haut de Fichiers du cours, tu vois maintenant quel dossier se trouve dans quel autre. Appuie sur l’un d’eux pour y revenir.",
+       "Oben in den Kursdateien siehst du jetzt, welcher Ordner in welchem liegt. Drück auf einen, um dorthin zurückzugehen."
+      ],
+      [
+       "On a subject’s page, files in a list open with one click. Tiles still need two.",
+       "Nella pagina di una materia, i file in elenco si aprono con un clic. I riquadri ne richiedono ancora due.",
+       "Sur la page d’une matière, les fichiers en liste s’ouvrent en un clic. Les vignettes en demandent toujours deux.",
+       "Auf der Seite eines Fachs öffnen sich Dateien in der Liste mit einem Klick. Kacheln brauchen weiterhin zwei."
+      ],
+      [
+       "Put your folders in your own order on a computer: drag a folder between two others. Let it go on top of a folder to put it inside.",
+       "Metti le cartelle nell’ordine che vuoi, su un computer: trascina una cartella tra altre due. Lasciala sopra una cartella per metterla dentro.",
+       "Range tes dossiers dans l’ordre que tu veux, sur un ordinateur : fais glisser un dossier entre deux autres. Lâche-le sur un dossier pour le mettre dedans.",
+       "Ordne deine Ordner am Computer, wie du willst: Zieh einen Ordner zwischen zwei andere. Lass ihn auf einem Ordner los, um ihn hineinzulegen."
+      ],
+      [
+       "Sort your files by name: press the two arrows at the top of Course files, then By name.",
+       "Ordina i tuoi file per nome: premi le due frecce in cima a File del corso, poi Per nome.",
+       "Trie tes fichiers par nom : appuie sur les deux flèches en haut de Fichiers du cours, puis sur Par nom.",
+       "Sortiere deine Dateien nach Namen: Drück oben in den Kursdateien auf die beiden Pfeile, dann auf Nach Name."
+      ],
+      [
+       "Writing a document in a narrow window? Buttons that no longer fit are behind the two small arrows at the top. Press them to see the rest.",
+       "Scrivi un documento in una finestra stretta? I pulsanti che non ci stanno più sono dietro le due piccole frecce in alto. Premile per vedere gli altri.",
+       "Tu écris un document dans une fenêtre étroite ? Les boutons qui n’ont plus de place sont derrière les deux petites flèches en haut. Appuie dessus pour voir les autres.",
+       "Du schreibst ein Dokument in einem schmalen Fenster? Knöpfe, die nicht mehr hineinpassen, sind oben hinter den zwei kleinen Pfeilen. Drück darauf, um die übrigen zu sehen."
+      ],
+      [
+       "Catch a friend while they are writing in something you share: a message comes up at the bell. Press it to go straight to where they are. In the Omnia app on your computer, it also reaches you while you use another program.",
+       "Sorprendi un amico mentre scrive in qualcosa che condividete: dalla campanella esce un messaggio. Premilo per andare dritto al punto in cui sta scrivendo. Nell’app Omnia sul computer ti raggiunge anche mentre usi un altro programma.",
+       "Surprends un ami pendant qu’il écrit dans quelque chose que vous partagez : un message sort de la cloche. Appuie dessus pour aller directement là où il écrit. Dans l’app Omnia sur ton ordinateur, il t’arrive aussi pendant que tu utilises un autre programme.",
+       "Erwische einen Freund, während er in etwas schreibt, das ihr teilt: An der Glocke erscheint eine Nachricht. Drück darauf, um direkt zu der Stelle zu kommen. In der Omnia-App auf deinem Computer erreicht sie dich auch, während du ein anderes Programm benutzt."
+      ],
+      [
+       "Choose whether Omnia on your computer may send you notifications when it is closed: your reminders, and when a friend is writing. Open Settings, then Notifications, and use the switch at the top.",
+       "Scegli se Omnia sul tuo computer può inviarti notifiche quando è chiusa: i tuoi promemoria, e quando un amico sta scrivendo. Apri Impostazioni, poi Notifiche, e usa l’interruttore in alto.",
+       "Choisis si Omnia sur ton ordinateur peut t’envoyer des notifications quand il est fermé : tes rappels, et quand un ami est en train d’écrire. Ouvre Réglages, puis Notifications, et utilise l’interrupteur en haut.",
+       "Wähle, ob Omnia auf deinem Computer dir Benachrichtigungen senden darf, wenn es geschlossen ist: deine Erinnerungen, und wenn ein Freund gerade schreibt. Öffne Einstellungen, dann Benachrichtigungen, und benutze den Schalter oben."
+      ],
+      [
+       "On the Friends page, everything now has its own place: files, dates and challenges. Press a friend on the left to see only what you have together. Right-click a file there to find it in Course files. If a friend shares several files, double-click one to add just that one.",
+       "Nella pagina Amici ogni cosa ha ora il suo posto: file, date e sfide. Premi un amico a sinistra per vedere solo ciò che avete insieme. Fai clic destro su un file per trovarlo nei file dei corsi. Se un amico condivide più file, fai doppio clic su uno per aggiungere solo quello.",
+       "Sur la page Amis, chaque chose a maintenant sa place : fichiers, dates et défis. Appuie sur un ami à gauche pour voir seulement ce que tu as en commun avec lui. Fais un clic droit sur un fichier pour le retrouver dans les fichiers de cours. Si un ami partage plusieurs fichiers, double-clique sur l’un d’eux pour n’ajouter que celui-là.",
+       "Auf der Seite Freunde hat jetzt alles seinen Platz: Dateien, Termine und Duelle. Drücke links auf einen Freund, um nur zu sehen, was ihr gemeinsam habt. Klicke mit der rechten Maustaste auf eine Datei, um sie in den Kursdateien zu finden. Teilt ein Freund mehrere Dateien, doppelklicke auf eine, um nur diese hinzuzufügen."
+      ]
+     ]
+    },
+    {
+     "name": [
+      "Credits",
+      "Crediti",
+      "Crédits",
+      "Kreditpunkte"
+     ],
+     "added": false,
+     "points": [
+      [
+       "Omnia can now connect a course in Credits to its subject, so you see its credits on the subject’s page. Nothing is connected until you press the button.",
+       "Omnia ora può collegare un corso nei Crediti alla sua materia, così vedi i crediti nella pagina della materia. Nulla viene collegato finché non premi il pulsante.",
+       "Omnia peut maintenant relier un cours dans Crédits à sa matière, et tu vois ses crédits sur la page de la matière. Rien n’est relié tant que tu n’appuies pas sur le bouton.",
+       "Omnia kann jetzt einen Kurs in den Credits mit seinem Fach verbinden. Du siehst die Credits dann auf der Seite des Fachs. Nichts wird verbunden, bevor du auf den Knopf drückst."
+      ]
+     ]
+    }
+   ]
   }
  ],
  "assets": {
   "arm64": {
-   "url": "https://github.com/eth4n-dev/omnia-releases/releases/download/v1.4.0/Omnia-darwin-arm64.zip",
-   "sha256": "31f635332e5d57241628a3dfe7045acb38832f1232a187fd22fa40957bc5a3f0",
-   "size": 158636883
+   "url": "https://github.com/eth4n-dev/omnia-releases/releases/download/v1.5.0/Omnia-darwin-arm64.zip",
+   "sha256": "0fe82199a3e10b88941cd1635a185dc27846eda5bdbdf24af2af86c7647df94a",
+   "size": 158962612
   }
  }
 }
